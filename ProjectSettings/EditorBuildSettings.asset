@@ -33,5 +33,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Lose.unity
     guid: 2fc518fd8b207294aac503706a72993e
   m_configObjects:
+    com.unity.addressableassets: {fileID: 11400000, guid: 5b4edd0b2f415c54299d55117cf59390, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: fbb608ba9f4b5d24686c5c21fd3b96cb, type: 3}
+    com.unity.localization.settings: {fileID: 11400000, guid: 0b30c2fdfa40524419d2ff9e7eb39309, type: 2}
   m_UseUCBPForAssetBundles: 0
