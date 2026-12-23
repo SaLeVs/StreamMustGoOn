@@ -21,11 +21,8 @@ namespace UI
         [SerializeField] private TMP_Text messageText;
         [SerializeField] private Button button;
 
-        [Tooltip("Optional: text of the button, switched between the two labels below.")]
+        [Tooltip("Optional: text of the button, switched between OK and cancel.")]
         [SerializeField] private TMP_Text buttonLabel;
-
-        [SerializeField] private string okLabel = "OK";
-        [SerializeField] private string cancelLabel = "CANCELAR";
 
         /// <summary>Raised when the notice goes away.</summary>
         public event Action Closed;
@@ -73,7 +70,7 @@ namespace UI
 
             if (messageText != null) messageText.text = message;
             if (button != null) button.gameObject.SetActive(!waiting || onCancel != null);
-            if (buttonLabel != null) buttonLabel.text = waiting ? cancelLabel : okLabel;
+            if (buttonLabel != null) buttonLabel.text = MenuText.Get(waiting ? "Cancel" : "Ok");
 
             // Drawn over everything else of its panel.
             transform.SetAsLastSibling();

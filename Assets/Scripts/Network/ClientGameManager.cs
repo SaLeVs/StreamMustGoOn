@@ -91,7 +91,7 @@ namespace Network
             catch (Exception e)
             {
                 Debug.LogException(e);
-                ConnectionFeedback.Report("Código de sala inválido ou serviço indisponível.");
+                ConnectionFeedback.Report(MenuText.Get("RelayCodeInvalid"));
                 return;
             }
 
@@ -106,7 +106,7 @@ namespace Network
             if (!NetworkManager.Singleton.StartClient())
             {
                 Debug.LogError($"ClientGameManager: StartClient failed. {NetworkSession.DescribeState()}");
-                ConnectionFeedback.Report("Não foi possível iniciar a conexão. Feche e reabra a sessão e tente de novo.");
+                ConnectionFeedback.Report(MenuText.Get("ConnectionStartFailed"));
             }
         }
 

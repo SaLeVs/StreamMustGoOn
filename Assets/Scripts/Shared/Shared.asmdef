@@ -1,3 +1,7 @@
 {
-	"name": "Shared"
+	"name": "Shared",
+	"references": [
+		"Unity.Localization",
+		"Unity.ResourceManager"
+	]
 }

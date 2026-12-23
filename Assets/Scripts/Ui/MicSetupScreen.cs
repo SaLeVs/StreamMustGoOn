@@ -177,6 +177,8 @@ namespace Ui
             // played on its own, without the network bootstrap.
             _input = InputOverride ?? new VivoxMicSetupInput(FindFirstObjectByType<VivoxManager>(), windowSeconds);
 
+            MenuText.LanguageChanged += MenuText_OnLanguageChanged;
+
             if (!_input.IsAvailable)
             {
                 EnterNoMicrophone();
@@ -331,7 +333,7 @@ namespace Ui
                 ((RectTransform)row.transform).anchoredPosition = template.anchoredPosition - new Vector2(0f, template.rect.height * i);
 
                 var label = row.GetComponentInChildren<TextMeshProUGUI>();
-                label.SetText(inUse ? $"•  {device}  <size=75%>(EM USO)</size>" : $"•  <u>{device}</u>");
+                label.SetText(inUse ? $"•  {device}  <size=75%>({MenuText.Get("MicInUse")})</size>" : $"•  <u>{device}</u>");
                 label.color = inUse ? activeColor : inkColor;
 
                 row.interactable = !inUse;
@@ -391,10 +393,28 @@ namespace Ui
             _input?.SetVolume(_volume);
 
             volumeSlider.SetValueWithoutNotify(_volume);
-            volumeText.SetText($"NÍVEL DO MICROFONE: {FormatDb(_volume)}");
+            RefreshVolumeText();
 
             // A new level is a new check.
             if (_phase == Phase.Done) SetPhase(Phase.Adjust);
+        }
+
+        private void RefreshVolumeText() => volumeText.SetText(MenuText.Get("MicLevel", FormatDb(_volume)));
+
+        /// <summary>Everything the sheet wrote itself, again. The hints of Phase.Adjust rewrite themselves every frame.</summary>
+        private void MenuText_OnLanguageChanged()
+        {
+            RefreshVolumeText();
+            RefreshHearSelf();
+
+            if (_phase == Phase.NoMicrophone)
+            {
+                EnterNoMicrophone();
+                return;
+            }
+
+            SetPhase(_phase);
+            BuildDeviceList();
         }
 
         private void ToggleHearSelf()
@@ -406,7 +426,7 @@ namespace Ui
 
         private void RefreshHearSelf()
         {
-            hearSelfText.SetText(_hearSelf ? "<u>OUVIR MINHA VOZ: SIM</u>" : "<u>OUVIR MINHA VOZ: NÃO</u>");
+            hearSelfText.SetText(MenuText.Get(_hearSelf ? "MicHearSelfOn" : "MicHearSelfOff"));
         }
 
         private void SetPhase(Phase phase)
@@ -414,15 +434,13 @@ namespace Ui
             _phase = phase;
 
             mainButton.interactable = true;
-            mainButtonText.SetText(phase == Phase.Adjust ? "PRONTO" : "CONTINUAR");
+            mainButtonText.SetText(MenuText.Get(phase == Phase.Adjust ? "MicDone" : "MicContinue"));
             skipButton.gameObject.SetActive(phase != Phase.NoMicrophone);
             hearSelfButton.gameObject.SetActive(phase != Phase.NoMicrophone);
 
             if (phase == Phase.Done)
             {
-                SetStatus($"Seu grito passou do LIMITE. Para não estourar o ouvido de ninguém, quem te ouvir vai te " +
-                          $"ouvir <nobr>{-_trim} dB</nobr> mais baixo. Para você e para o jogo nada muda: cada nível " +
-                          "continua onde está na barra.", activeColor);
+                SetStatus(MenuText.Get("MicTrimmed", -_trim), activeColor);
             }
         }
 
@@ -432,9 +450,9 @@ namespace Ui
             float now = Time.unscaledTime;
 
             if (now - _lastClipTime < 1.5f)
-                SetStatus("Seu microfone está saturando antes do jogo: baixe o volume de entrada dele no Windows (Configurações > Som).", activeColor);
+                SetStatus(MenuText.Get("MicClipping"), activeColor);
             else if (now - _lastOverCeilingTime < 1.5f)
-                SetStatus("Isso passou do LIMITE: estouraria o ouvido de quem te ouve. Quando você terminar, eu abaixo para eles.", activeColor);
+                SetStatus(MenuText.Get("MicOverLimit"), activeColor);
             else
                 SetStatus(string.Empty, inkColor);
         }
@@ -454,7 +472,7 @@ namespace Ui
             // Nothing to set a level for: the line, its buttons and its labels go.
             volumeText.gameObject.SetActive(false);
             volumeSlider.transform.parent.gameObject.SetActive(false);
-            SetStatus("Não encontrei nenhum microfone. Dá para jogar assim e ajustar depois em Opções > Microfone.", inkColor);
+            SetStatus(MenuText.Get("MicNotFound"), inkColor);
         }
 
         // ---- The bar ----
@@ -554,6 +572,7 @@ namespace Ui
 
         private void OnDestroy()
         {
+            MenuText.LanguageChanged -= MenuText_OnLanguageChanged;
             Release();
         }
 

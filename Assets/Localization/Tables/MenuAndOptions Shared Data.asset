@@ -19,6 +19,458 @@ MonoBehaviour:
     m_Key: LoadingLive
     m_Metadata:
       m_Items: []
+  - m_Id: 388290808344576
+    m_Key: StreamEnded
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538880
+    m_Key: LostAndFound
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538881
+    m_Key: MicTitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538882
+    m_Key: MicHeading
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538883
+    m_Key: MicInstructions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538884
+    m_Key: MicMeterTitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538885
+    m_Key: MicWhisper
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538886
+    m_Key: MicSpeech
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538887
+    m_Key: MicShout
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538888
+    m_Key: MicWhisperRange
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538889
+    m_Key: MicSpeechRange
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538890
+    m_Key: MicShoutRange
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538891
+    m_Key: MicLimit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538892
+    m_Key: MicQuieter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538893
+    m_Key: MicLouder
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538894
+    m_Key: MicSkip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538895
+    m_Key: MicDone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538896
+    m_Key: MicContinue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538897
+    m_Key: MicInUse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538898
+    m_Key: MicLevel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538899
+    m_Key: MicHearSelfOn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538900
+    m_Key: MicHearSelfOff
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538901
+    m_Key: MicTrimmed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538902
+    m_Key: MicClipping
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538903
+    m_Key: MicOverLimit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538904
+    m_Key: MicNotFound
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538905
+    m_Key: MenuOnline
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538906
+    m_Key: MenuLocal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538907
+    m_Key: MenuOptions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538908
+    m_Key: MenuQuit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538909
+    m_Key: MenuCredits
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538910
+    m_Key: MenuTutorial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538911
+    m_Key: MenuCreate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538912
+    m_Key: MenuJoin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538913
+    m_Key: MenuBack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538914
+    m_Key: MenuCodePlaceholder
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538915
+    m_Key: MenuPortPlaceholder
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538916
+    m_Key: MenuIpPlaceholder
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538917
+    m_Key: Ok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538918
+    m_Key: Cancel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538919
+    m_Key: CreditsGuilherme
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538920
+    m_Key: CreditsIgor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538921
+    m_Key: CreditsJorge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538922
+    m_Key: CreditsCamille
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538923
+    m_Key: CreditsBetaTesters
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538924
+    m_Key: LobbyStart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538925
+    m_Key: LobbyReady
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538926
+    m_Key: LobbyNotReady
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538927
+    m_Key: LobbyHost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538928
+    m_Key: LobbyGuest
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538929
+    m_Key: LobbyWaiting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538930
+    m_Key: LobbyPlayerFallback
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538931
+    m_Key: LobbyPlayerInfo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538932
+    m_Key: LobbyForever
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538933
+    m_Key: LobbyDeath
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538934
+    m_Key: LobbyMute
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538935
+    m_Key: OptionsAudio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538936
+    m_Key: OptionsSensitivity
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538937
+    m_Key: OptionsLevel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538938
+    m_Key: OptionsMusic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538939
+    m_Key: OptionsSfx
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538940
+    m_Key: OptionsVoices
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538941
+    m_Key: OptionsDonationTts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538942
+    m_Key: OptionsDonations
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538943
+    m_Key: OptionsBrightness
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538944
+    m_Key: OptionsReadDonationsOn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538945
+    m_Key: OptionsReadDonationsOff
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538946
+    m_Key: OptionsMicTestStart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538947
+    m_Key: OptionsMicTestStop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538948
+    m_Key: DevicesTitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538949
+    m_Key: DevicesInput
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538950
+    m_Key: DevicesOutput
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538951
+    m_Key: DevicesInUse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538952
+    m_Key: VoiceSilence
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538953
+    m_Key: VoiceWhisper
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538954
+    m_Key: VoiceSpeech
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538955
+    m_Key: VoiceShout
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538956
+    m_Key: NoticeCreating
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538957
+    m_Key: NoticeSearching
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538958
+    m_Key: NoticeConnecting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538959
+    m_Key: NoticeCanceling
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538960
+    m_Key: NoticeCreateFailedRetry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538961
+    m_Key: NoticeCreateFailed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538962
+    m_Key: NoticeJoinFailed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538963
+    m_Key: NoticeConnectFailed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538964
+    m_Key: NoticeOnlineUnavailable
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538965
+    m_Key: CodeEmpty
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538966
+    m_Key: CodeLength
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538967
+    m_Key: CodeLengthRange
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538968
+    m_Key: CodeCharacters
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538969
+    m_Key: CodeInvalid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538970
+    m_Key: MatchNotFound
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538971
+    m_Key: MatchFull
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538972
+    m_Key: MatchLocked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538973
+    m_Key: MatchStarted
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538974
+    m_Key: ServiceRateLimited
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538975
+    m_Key: ServiceNoAnswer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538976
+    m_Key: PortEmpty
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538977
+    m_Key: PortInvalid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538978
+    m_Key: IpEmpty
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538979
+    m_Key: IpInvalid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538980
+    m_Key: LanHostFailed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538981
+    m_Key: LanConnectFailed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538982
+    m_Key: RelayCodeInvalid
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538983
+    m_Key: ConnectionStartFailed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538984
+    m_Key: RelayCreateFailed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538985
+    m_Key: RelayCodeFailed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538986
+    m_Key: DisconnectNoAnswer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538987
+    m_Key: DisconnectLost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538988
+    m_Key: DisconnectReason
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538989
+    m_Key: DisconnectTransport
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538990
+    m_Key: RefusedFull
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538991
+    m_Key: RefusedStarted
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

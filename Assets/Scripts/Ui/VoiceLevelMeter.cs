@@ -52,8 +52,24 @@ namespace Ui
         private float _nextVivoxLookup;
 
 
+        // Kept, since the label is written every frame.
+        private string _silenceName, _whisperName, _speechName, _shoutName;
+
+        private void ReadNames()
+        {
+            _silenceName = MenuText.Get("VoiceSilence");
+            _whisperName = MenuText.Get("VoiceWhisper");
+            _speechName = MenuText.Get("VoiceSpeech");
+            _shoutName = MenuText.Get("VoiceShout");
+        }
+
+        private void OnDisable() => MenuText.LanguageChanged -= ReadNames;
+
         private void OnEnable()
         {
+            ReadNames();
+            MenuText.LanguageChanged += ReadNames;
+
             _peak = 0f;
             _shown = 0f;
 
@@ -153,12 +169,12 @@ namespace Ui
 
         private string NameFor(float energy)
         {
-            if (energy <= 0f) return "Silêncio";
-            if (voiceProfile == null) return "Fala";
-            if (energy >= voiceProfile.ShoutEnergy) return "Grito";
-            if (energy >= voiceProfile.SpeechEnergy) return "Fala";
+            if (energy <= 0f) return _silenceName;
+            if (voiceProfile == null) return _speechName;
+            if (energy >= voiceProfile.ShoutEnergy) return _shoutName;
+            if (energy >= voiceProfile.SpeechEnergy) return _speechName;
 
-            return "Sussurro";
+            return _whisperName;
         }
     }
 }

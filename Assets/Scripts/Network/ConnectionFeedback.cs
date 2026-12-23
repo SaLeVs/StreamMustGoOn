@@ -10,6 +10,11 @@ namespace Network
     {
         [SerializeField] private TMP_Text messageLabel;
         [SerializeField] private float messageDuration = 8f;
+
+        // Why the host refused a connection. It sends the table key, not the text, so whoever was
+        // refused reads it in their own language.
+        public const string REFUSED_FULL = "RefusedFull";
+        public const string REFUSED_STARTED = "RefusedStarted";
         
         public static string LastMessage { get; private set; }
 
@@ -89,21 +94,22 @@ namespace Network
         {
             if (!string.IsNullOrWhiteSpace(reason) && reason.Contains("MaxConnectionAttempts"))
             {
-                return "Ninguém respondeu nesse IP e porta. Confira os dois, se a partida já foi criada e o firewall do host.";
+                return MenuText.Get("DisconnectNoAnswer");
             }
 
             if (string.IsNullOrWhiteSpace(reason) || reason.StartsWith("[Disconnect Event]"))
             {
-                return "Conexão recusada ou perdida. Verifique o IP, a porta ou o firewall (UDP de entrada).";
+                return MenuText.Get("DisconnectLost");
             }
 
-            return $"Desconectado: {reason}";
+            if (reason is REFUSED_FULL or REFUSED_STARTED) reason = MenuText.Get(reason);
+
+            return MenuText.Get("DisconnectReason", reason);
         }
 
         private void NetworkManager_OnTransportFailure()
         {
-            Report(
-                "Falha de transporte: o host caiu ou a porta está ocupada. Verifique o IP, a porta ou o firewall (UDP de entrada).");
+            Report(MenuText.Get("DisconnectTransport"));
         }
 
         public static void Report(string message)

@@ -24,7 +24,6 @@ public class AudioDeviceSettings : MonoBehaviour
     const float k_minSliderVolume = -50;
     const float k_maxSliderVolume = 50;
     const float k_voiceMeterSpeed = 3;
-    const string k_effectiveDevicePrefix = "Dispositivo em uso:";
     const string k_unknownDevice = "-";
 
     // Vivox exists as a service only once UnityServices has come up, and it lists no device and
@@ -98,8 +97,8 @@ public class AudioDeviceSettings : MonoBehaviour
         InputDeviceVolume.SetValueWithoutNotify(vivox.InputDeviceVolume);
         OutputDeviceVolume.SetValueWithoutNotify(vivox.OutputDeviceVolume);
 
-        EffectiveInputDeviceText.text = $"{k_effectiveDevicePrefix} {DeviceLabel(vivox.EffectiveInputDevice)}";
-        EffectiveOutputDeviceText.text = $"{k_effectiveDevicePrefix} {DeviceLabel(vivox.EffectiveOutputDevice)}";
+        EffectiveInputDeviceText.text = MenuText.Get("DevicesInUse", DeviceLabel(vivox.EffectiveInputDevice));
+        EffectiveOutputDeviceText.text = MenuText.Get("DevicesInUse", DeviceLabel(vivox.EffectiveOutputDevice));
 
         _devicesBuilt = true;
     }
@@ -227,7 +226,7 @@ public class AudioDeviceSettings : MonoBehaviour
 
     void EffectiveInputDeviceChanged()
     {
-        EffectiveInputDeviceText.text = $"{k_effectiveDevicePrefix} {DeviceLabel(VivoxService.Instance.EffectiveInputDevice)}";
+        EffectiveInputDeviceText.text = MenuText.Get("DevicesInUse", DeviceLabel(VivoxService.Instance.EffectiveInputDevice));
 
         // Each mic keeps its own level, which VivoxManager puts back when it becomes the one in use.
         InputDeviceVolume.SetValueWithoutNotify(MicSettings.CurrentInputVolume);
@@ -243,7 +242,7 @@ public class AudioDeviceSettings : MonoBehaviour
 
     void EffectiveOutputDeviceChanged()
     {
-        EffectiveOutputDeviceText.text = $"{k_effectiveDevicePrefix} {DeviceLabel(VivoxService.Instance.EffectiveOutputDevice)}";
+        EffectiveOutputDeviceText.text = MenuText.Get("DevicesInUse", DeviceLabel(VivoxService.Instance.EffectiveOutputDevice));
     }
 
     private void OnInputVolumeChanged(float val)

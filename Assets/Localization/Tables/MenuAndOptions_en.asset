@@ -22,6 +22,517 @@ MonoBehaviour:
     m_Localized: Loading live...
     m_Metadata:
       m_Items: []
+  - m_Id: 388290808344576
+    m_Localized: STREAM ENDED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538880
+    m_Localized: LOST AND FOUND
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538881
+    m_Localized: SOUND CHECK SHEET
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538882
+    m_Localized: TEST AND ADJUST YOUR MICROPHONE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538883
+    m_Localized: 'Talk, whisper and shout as you like: the bar shows live what the
+      game hears in your voice. Adjust the level on the line at the bottom until
+      each one lands on its color.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538884
+    m_Localized: 'WHAT THE GAME HEARS:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538885
+    m_Localized: WHISPER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538886
+    m_Localized: TALK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538887
+    m_Localized: SHOUT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538888
+    m_Localized: Up to 8 m. The monster can't hear it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538889
+    m_Localized: Up to 24 m. The monster hears it up close.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538890
+    m_Localized: Up to 40 m. The monster hears it from afar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538891
+    m_Localized: LIMIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538892
+    m_Localized: quieter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538893
+    m_Localized: louder
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538894
+    m_Localized: <u>SKIP</u>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538895
+    m_Localized: DONE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538896
+    m_Localized: CONTINUE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538897
+    m_Localized: IN USE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538898
+    m_Localized: 'MICROPHONE LEVEL: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538899
+    m_Localized: '<u>HEAR MY VOICE: YES</u>'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538900
+    m_Localized: '<u>HEAR MY VOICE: NO</u>'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538901
+    m_Localized: 'Your shout went over the LIMIT. To spare everyone''s ears, whoever
+      hears you will hear you <nobr>{0} dB</nobr> quieter. For you and for the game
+      nothing changes: each level stays where it is on the bar.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538902
+    m_Localized: 'Your microphone is clipping before it reaches the game: lower its
+      input volume in Windows (Settings > Sound).'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538903
+    m_Localized: 'That went over the LIMIT: it would hurt the ears of whoever hears
+      you. When you finish, I''ll turn it down for them.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538904
+    m_Localized: No microphone found. You can play like this and adjust it later
+      in Options > Microphone.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538905
+    m_Localized: ONLINE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538906
+    m_Localized: LOCAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538907
+    m_Localized: OPTIONS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538908
+    m_Localized: QUIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538909
+    m_Localized: 'C
+
+      R
+
+      E
+
+      D
+
+      I
+
+      T
+
+      S'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538910
+    m_Localized: 'T
+
+      U
+
+      T
+
+      O
+
+      R
+
+      I
+
+      A
+
+      L'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538911
+    m_Localized: CREATE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538912
+    m_Localized: JOIN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538913
+    m_Localized: MENU
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538914
+    m_Localized: CODE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538915
+    m_Localized: Enter the port...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538916
+    m_Localized: Enter the IP...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538917
+    m_Localized: OK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538918
+    m_Localized: CANCEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538919
+    m_Localized: '
+
+      Programming
+
+      Game Designer'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538920
+    m_Localized: '
+
+      3D Modeling
+
+      Game Designer'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538921
+    m_Localized: '
+
+      3D Character
+
+      Animation'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538922
+    m_Localized: '
+
+      UI/UX
+
+      Texturing'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538923
+    m_Localized: 'BETA TESTERS
+
+      Special thanks to:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538924
+    m_Localized: START
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538925
+    m_Localized: READY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538926
+    m_Localized: NOT READY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538927
+    m_Localized: HOST
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538928
+    m_Localized: GUEST
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538929
+    m_Localized: WAITING...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538930
+    m_Localized: Player {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538931
+    m_Localized: This professional has the right to record low-quality scenes, use
+      questionable materials and try to exploit the theater for the benefit of the
+      audience and the regulations.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538932
+    m_Localized: FOREVER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538933
+    m_Localized: DEATH
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538934
+    m_Localized: MUTE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538935
+    m_Localized: AUDIO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538936
+    m_Localized: SENSITIVITY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538937
+    m_Localized: LEVEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538938
+    m_Localized: MUSIC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538939
+    m_Localized: SOUND EFFECTS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538940
+    m_Localized: VOICES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538941
+    m_Localized: DONATIONS (TTS)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538942
+    m_Localized: DONATIONS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538943
+    m_Localized: Brightness
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538944
+    m_Localized: 'READ DONATIONS: YES'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538945
+    m_Localized: 'READ DONATIONS: NO'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538946
+    m_Localized: TEST MICROPHONE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538947
+    m_Localized: STOP TEST
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538948
+    m_Localized: Devices
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538949
+    m_Localized: Input device
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538950
+    m_Localized: Output device
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538951
+    m_Localized: 'Device in use: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538952
+    m_Localized: Silence
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538953
+    m_Localized: Whisper
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538954
+    m_Localized: Talk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538955
+    m_Localized: Shout
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538956
+    m_Localized: Creating the match...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538957
+    m_Localized: Looking for the match...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538958
+    m_Localized: Connecting to {0}...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538959
+    m_Localized: Canceling...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538960
+    m_Localized: Could not create the match. Try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538961
+    m_Localized: Could not create the match.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538962
+    m_Localized: Could not join the match. Try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538963
+    m_Localized: Could not connect to {0}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538964
+    m_Localized: Online servers are unavailable on this network. Use LAN mode.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538965
+    m_Localized: Enter the match code.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538966
+    m_Localized: The match code has {0} characters, and you typed {1}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538967
+    m_Localized: '{0} to {1}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538968
+    m_Localized: The match code only has letters and numbers.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538969
+    m_Localized: Invalid code. Check the code and try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538970
+    m_Localized: Match not found. Check the code and try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538971
+    m_Localized: That match is already full.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538972
+    m_Localized: That match is not accepting new players.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538973
+    m_Localized: That match has already started. Ask its creator for a new code.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538974
+    m_Localized: Too many attempts in a row. Wait a few seconds and try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538975
+    m_Localized: No answer from the match service. Check your internet and try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538976
+    m_Localized: Enter the match port (e.g. 7777).
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538977
+    m_Localized: 'Invalid port: ''{0}''. Use a number between 1 and 65535.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538978
+    m_Localized: Enter the IP of whoever created the match (e.g. 192.168.0.10).
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538979
+    m_Localized: 'Invalid IP: ''{0}''. Use the format 0.0.0.0 (e.g. 192.168.0.10).'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538980
+    m_Localized: Could not host on port {0}. It may be in use or blocked by the firewall.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538981
+    m_Localized: Could not connect to {0}. Check the IP, the port and the host's
+      firewall.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538982
+    m_Localized: Invalid room code or service unavailable.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538983
+    m_Localized: Could not start the connection. Close and reopen the session and
+      try again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538984
+    m_Localized: Could not create the room on Relay. Check your internet connection.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538985
+    m_Localized: Could not get the room code.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538986
+    m_Localized: Nobody answered at that IP and port. Check both, whether the match
+      was already created, and the host's firewall.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538987
+    m_Localized: Connection refused or lost. Check the IP, the port or the firewall
+      (inbound UDP).
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538988
+    m_Localized: 'Disconnected: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538989
+    m_Localized: 'Transport failure: the host went down or the port is busy. Check
+      the IP, the port or the firewall (inbound UDP).'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538990
+    m_Localized: The match is full (4 players maximum).
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538991
+    m_Localized: That match has already started. Wait for it to end or ask someone
+      to create another.
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

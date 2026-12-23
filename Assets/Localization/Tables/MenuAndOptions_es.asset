@@ -17,7 +17,506 @@ MonoBehaviour:
   m_SharedData: {fileID: 11400000, guid: 6e8b838f28399ea4a9e63ef9f935b8f7, type: 2}
   m_Metadata:
     m_Items: []
-  m_TableData: []
+  m_TableData:
+  - m_Id: 385575017476096
+    m_Localized: "Cargando transmisi\xF3n..."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290808344576
+    m_Localized: "FIN DE LA TRANSMISI\xD3N"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538880
+    m_Localized: OBJETOS PERDIDOS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538881
+    m_Localized: FICHA DE PRUEBA DE SONIDO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538882
+    m_Localized: "PRUEBA Y AJUSTA TU MICR\xD3FONO"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538883
+    m_Localized: "Habla, susurra y grita con libertad: la barra muestra en vivo lo
+      que el juego entiende de tu voz. Ajusta el nivel en la l\xEDnea de abajo hasta
+      que cada uno caiga en su color."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538884
+    m_Localized: 'LO QUE EL JUEGO ENTIENDE:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538885
+    m_Localized: SUSURRO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538886
+    m_Localized: HABLA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538887
+    m_Localized: GRITO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538888
+    m_Localized: Hasta 8 m. El monstruo no oye.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538889
+    m_Localized: Hasta 24 m. El monstruo oye de cerca.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538890
+    m_Localized: Hasta 40 m. El monstruo oye de lejos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538891
+    m_Localized: "L\xCDMITE"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538892
+    m_Localized: "m\xE1s bajo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538893
+    m_Localized: "m\xE1s alto"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538894
+    m_Localized: <u>OMITIR</u>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538895
+    m_Localized: LISTO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538896
+    m_Localized: CONTINUAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538897
+    m_Localized: EN USO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538898
+    m_Localized: "NIVEL DEL MICR\xD3FONO: {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538899
+    m_Localized: "<u>O\xCDR MI VOZ: S\xCD</u>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538900
+    m_Localized: "<u>O\xCDR MI VOZ: NO</u>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538901
+    m_Localized: "Tu grito pas\xF3 del L\xCDMITE. Para no reventarle los o\xEDdos
+      a nadie, quien te oiga te oir\xE1 <nobr>{0} dB</nobr> m\xE1s bajo. Para ti
+      y para el juego nada cambia: cada nivel sigue donde est\xE1 en la barra."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538902
+    m_Localized: "Tu micr\xF3fono se satura antes de llegar al juego: baja su volumen
+      de entrada en Windows (Configuraci\xF3n > Sonido)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538903
+    m_Localized: "Eso pas\xF3 del L\xCDMITE: le reventar\xEDa los o\xEDdos a quien
+      te oye. Cuando termines, lo bajo para ellos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538904
+    m_Localized: "No encontr\xE9 ning\xFAn micr\xF3fono. Puedes jugar as\xED y ajustarlo
+      despu\xE9s en Opciones > Micr\xF3fono."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538905
+    m_Localized: ONLINE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538906
+    m_Localized: LOCAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538907
+    m_Localized: OPCIONES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538908
+    m_Localized: SALIR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538909
+    m_Localized: "C\nR\n\xC9\nD\nI\nT\nO\nS"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538910
+    m_Localized: 'T
+
+      U
+
+      T
+
+      O
+
+      R
+
+      I
+
+      A
+
+      L'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538911
+    m_Localized: CREAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538912
+    m_Localized: ENTRAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538913
+    m_Localized: "MEN\xDA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538914
+    m_Localized: "C\xD3DIGO"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538915
+    m_Localized: Puerto...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538916
+    m_Localized: IP...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538917
+    m_Localized: OK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538918
+    m_Localized: CANCELAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538919
+    m_Localized: "\nProgramaci\xF3n\nGame Designer"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538920
+    m_Localized: '
+
+      Modelado 3D
+
+      Game Designer'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538921
+    m_Localized: "\nPersonaje 3D\nAnimaci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538922
+    m_Localized: '
+
+      UI/UX
+
+      Texturizado'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538923
+    m_Localized: 'BETA TESTERS
+
+      Un agradecimiento especial a:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538924
+    m_Localized: INICIAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538925
+    m_Localized: LISTO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538926
+    m_Localized: NO LISTO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538927
+    m_Localized: "ANFITRI\xD3N"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538928
+    m_Localized: INVITADO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538929
+    m_Localized: ESPERANDO...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538930
+    m_Localized: Jugador {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538931
+    m_Localized: Este profesional tiene derecho a grabar escenas de baja calidad,
+      usar materiales dudosos e intentar explotar el teatro en beneficio de la audiencia
+      y del reglamento.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538932
+    m_Localized: PARA SIEMPRE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538933
+    m_Localized: MUERTE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538934
+    m_Localized: MUDO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538935
+    m_Localized: AUDIO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538936
+    m_Localized: SENSIBILIDAD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538937
+    m_Localized: NIVEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538938
+    m_Localized: "M\xDASICA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538939
+    m_Localized: EFECTOS DE SONIDO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538940
+    m_Localized: VOCES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538941
+    m_Localized: DONACIONES (TTS)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538942
+    m_Localized: DONACIONES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538943
+    m_Localized: Brillo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538944
+    m_Localized: "LEER DONACIONES: S\xCD"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538945
+    m_Localized: 'LEER DONACIONES: NO'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538946
+    m_Localized: "PROBAR MICR\xD3FONO"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538947
+    m_Localized: DETENER PRUEBA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538948
+    m_Localized: Dispositivos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538949
+    m_Localized: Dispositivo de entrada
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538950
+    m_Localized: Dispositivo de salida
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538951
+    m_Localized: 'Dispositivo en uso: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538952
+    m_Localized: Silencio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538953
+    m_Localized: Susurro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538954
+    m_Localized: Habla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538955
+    m_Localized: Grito
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538956
+    m_Localized: Creando la partida...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538957
+    m_Localized: Buscando la partida...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538958
+    m_Localized: Conectando a {0}...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538959
+    m_Localized: Cancelando...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538960
+    m_Localized: "No se pudo crear la partida. Int\xE9ntalo de nuevo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538961
+    m_Localized: No se pudo crear la partida.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538962
+    m_Localized: "No se pudo entrar en la partida. Int\xE9ntalo de nuevo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538963
+    m_Localized: No se pudo conectar a {0}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538964
+    m_Localized: Servidores online no disponibles en esta red. Usa el modo LAN.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538965
+    m_Localized: "Escribe el c\xF3digo de la partida."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538966
+    m_Localized: "El c\xF3digo de la partida tiene {0} caracteres y escribiste {1}."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538967
+    m_Localized: de {0} a {1}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538968
+    m_Localized: "El c\xF3digo de la partida solo tiene letras y n\xFAmeros."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538969
+    m_Localized: "C\xF3digo no v\xE1lido. Revisa el c\xF3digo e int\xE9ntalo de nuevo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538970
+    m_Localized: "Partida no encontrada. Revisa el c\xF3digo e int\xE9ntalo de nuevo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538971
+    m_Localized: "Esa partida ya est\xE1 llena."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538972
+    m_Localized: Esa partida no acepta nuevos jugadores.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538973
+    m_Localized: "Esa partida ya empez\xF3. P\xEDdele un c\xF3digo nuevo a quien
+      la cre\xF3."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538974
+    m_Localized: "Demasiados intentos seguidos. Espera unos segundos e int\xE9ntalo
+      de nuevo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538975
+    m_Localized: "El servicio de partidas no responde. Revisa tu internet e int\xE9ntalo
+      de nuevo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538976
+    m_Localized: 'Escribe el puerto de la partida (ej.: 7777).'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538977
+    m_Localized: "Puerto no v\xE1lido: '{0}'. Usa un n\xFAmero entre 1 y 65535."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538978
+    m_Localized: "Escribe la IP de quien cre\xF3 la partida (ej.: 192.168.0.10)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538979
+    m_Localized: "IP no v\xE1lida: '{0}'. Usa el formato 0.0.0.0 (ej.: 192.168.0.10)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538980
+    m_Localized: No se pudo crear la partida en el puerto {0}. Puede estar en uso
+      o bloqueado por el firewall.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538981
+    m_Localized: "No se pudo conectar a {0}. Revisa la IP, el puerto y el firewall
+      del anfitri\xF3n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538982
+    m_Localized: "C\xF3digo de sala no v\xE1lido o servicio no disponible."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538983
+    m_Localized: "No se pudo iniciar la conexi\xF3n. Cierra y vuelve a abrir la sesi\xF3n
+      e int\xE9ntalo de nuevo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538984
+    m_Localized: "No se pudo crear la sala en Relay. Revisa tu conexi\xF3n a internet."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538985
+    m_Localized: "No se pudo obtener el c\xF3digo de la sala."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538986
+    m_Localized: "Nadie respondi\xF3 en esa IP y puerto. Revisa ambos, si la partida
+      ya fue creada y el firewall del anfitri\xF3n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538987
+    m_Localized: "Conexi\xF3n rechazada o perdida. Revisa la IP, el puerto o el firewall
+      (UDP de entrada)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538988
+    m_Localized: 'Desconectado: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538989
+    m_Localized: "Fallo de transporte: el anfitri\xF3n se cay\xF3 o el puerto est\xE1
+      ocupado. Revisa la IP, el puerto o el firewall (UDP de entrada)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538990
+    m_Localized: "La partida est\xE1 llena (m\xE1ximo de 4 jugadores)."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 388290812538991
+    m_Localized: "Esa partida ya empez\xF3. Espera a que termine o pide que creen
+      otra."
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

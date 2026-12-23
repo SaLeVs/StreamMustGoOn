@@ -80,7 +80,7 @@ namespace UI
             if (!CheckOnlineAvailable()) return;
 
             SetBusy(true);
-            ShowWaiting(onlineNotice, "Criando a partida...");
+            ShowWaiting(onlineNotice, MenuText.Get("NoticeCreating"));
 
             bool created = await Lobby.instance.CreateLobbyAsync();
 
@@ -88,7 +88,7 @@ namespace UI
 
             if (!created)
             {
-                FailIfStillWaiting(onlineNotice, "Não foi possível criar a partida. Tente de novo.");
+                FailIfStillWaiting(onlineNotice, MenuText.Get("NoticeCreateFailedRetry"));
                 return;
             }
 
@@ -112,7 +112,7 @@ namespace UI
             if (!CheckOnlineAvailable()) return;
 
             SetBusy(true);
-            ShowWaiting(onlineNotice, "Procurando a partida...");
+            ShowWaiting(onlineNotice, MenuText.Get("NoticeSearching"));
 
             bool joined = await Lobby.instance.JoinLobbyByCodeAsync(lobbyCode);
 
@@ -120,7 +120,7 @@ namespace UI
 
             if (!joined)
             {
-                FailIfStillWaiting(onlineNotice, "Não foi possível entrar na partida. Tente de novo.");
+                FailIfStillWaiting(onlineNotice, MenuText.Get("NoticeJoinFailed"));
                 return;
             }
 
@@ -143,21 +143,21 @@ namespace UI
 
         private string CheckLobbyCode(string code)
         {
-            if (code.Length == 0) return "Digite o código da partida.";
+            if (code.Length == 0) return MenuText.Get("CodeEmpty");
 
             if (code.Length < lobbyCodeMinLength || code.Length > lobbyCodeMaxLength)
             {
                 string expected = lobbyCodeMinLength == lobbyCodeMaxLength
                     ? $"{lobbyCodeMinLength}"
-                    : $"de {lobbyCodeMinLength} a {lobbyCodeMaxLength}";
+                    : MenuText.Get("CodeLengthRange", lobbyCodeMinLength, lobbyCodeMaxLength);
 
-                return $"O código da partida tem {expected} caracteres, e você digitou {code.Length}.";
+                return MenuText.Get("CodeLength", expected, code.Length);
             }
 
             foreach (char c in code)
             {
                 bool isAsciiLetterOrDigit = c is >= 'A' and <= 'Z' or >= '0' and <= '9';
-                if (!isAsciiLetterOrDigit) return "O código da partida só tem letras e números.";
+                if (!isAsciiLetterOrDigit) return MenuText.Get("CodeCharacters");
             }
 
             return null;
@@ -171,13 +171,13 @@ namespace UI
             if (!lan.ValidateHost()) return;
 
             SetBusy(true);
-            ShowWaiting(lanNotice, "Criando a partida...");
+            ShowWaiting(lanNotice, MenuText.Get("NoticeCreating"));
 
             // Started: the Lobby scene is loading, and the menu stays locked until it is gone.
             if (await lan.StartSessionLanAsync()) return;
 
             SetBusy(false);
-            FailIfStillWaiting(lanNotice, "Não foi possível criar a partida.");
+            FailIfStillWaiting(lanNotice, MenuText.Get("NoticeCreateFailed"));
         }
 
         public async void JoinLanGame()
@@ -190,24 +190,24 @@ namespace UI
             string address = lan.JoinAddress;
 
             SetBusy(true);
-            ShowWaiting(lanNotice, $"Conectando a {address}...");
+            ShowWaiting(lanNotice, MenuText.Get("NoticeConnecting", address));
 
             if (!await lan.JoinSessionLanAsync())
             {
                 SetBusy(false);
-                FailIfStillWaiting(lanNotice, $"Não foi possível conectar a {address}.");
+                FailIfStillWaiting(lanNotice, MenuText.Get("NoticeConnectFailed", address));
                 return;
             }
 
             // The attempt is under way. If the host answers it moves us into its Lobby scene; a
             // refusal or a timeout comes back through ConnectionFeedback (PresentConnectionMessage).
             // A wrong IP takes the transport a whole minute to give up, so the player may cancel.
-            ShowWaiting(lanNotice, $"Conectando a {address}...", CancelLanJoin);
+            ShowWaiting(lanNotice, MenuText.Get("NoticeConnecting", address), CancelLanJoin);
         }
 
         private async void CancelLanJoin()
         {
-            ShowWaiting(lanNotice, "Cancelando...");
+            ShowWaiting(lanNotice, MenuText.Get("NoticeCanceling"));
 
             await NetworkSession.EnsureStoppedAsync();
 
@@ -264,7 +264,7 @@ namespace UI
         {
             if (OnlineServices.IsAvailable) return true;
 
-            ShowNotice(onlineNotice, "Servidores online indisponíveis nesta rede. Use o modo LAN.");
+            ShowNotice(onlineNotice, MenuText.Get("NoticeOnlineUnavailable"));
             return false;
         }
 

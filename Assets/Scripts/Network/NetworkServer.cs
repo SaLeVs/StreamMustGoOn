@@ -36,13 +36,13 @@ namespace Network
             {
                 if (_networkManager.ConnectedClientsIds.Count >= MaxPlayers)
                 {
-                    Refuse(response, "A partida está cheia (máximo de 4 jogadores).");
+                    Refuse(response, ConnectionFeedback.REFUSED_FULL);
                     return;
                 }
 
                 if (IsMatchUnderway(SceneManager.GetActiveScene().name))
                 {
-                    Refuse(response, "Essa partida já começou. Espere ela acabar ou peça para criarem outra.");
+                    Refuse(response, ConnectionFeedback.REFUSED_STARTED);
                     return;
                 }
             }

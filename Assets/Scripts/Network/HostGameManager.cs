@@ -39,7 +39,7 @@ namespace Network
             catch (Exception e)
             {
                 Debug.LogError(e);
-                ConnectionFeedback.Report("Não foi possível criar a sala no Relay. Verifique a conexão com a internet.");
+                ConnectionFeedback.Report(MenuText.Get("RelayCreateFailed"));
                 return null;
             }
 
@@ -50,7 +50,7 @@ namespace Network
             catch (Exception e)
             {
                 Debug.LogError(e);
-                ConnectionFeedback.Report("Não foi possível obter o código da sala.");
+                ConnectionFeedback.Report(MenuText.Get("RelayCodeFailed"));
                 return null;
             }
 

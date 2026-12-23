@@ -94,7 +94,7 @@ namespace Network
 
             if (!await HostSingleton.instance.gameManager.StartLanHostAsync())
             {
-                ConnectionFeedback.Report($"Não foi possível hospedar na porta {portNumber}. Ela pode estar em uso ou bloqueada pelo firewall.");
+                ConnectionFeedback.Report(MenuText.Get("LanHostFailed", portNumber));
                 return false;
             }
 
@@ -120,7 +120,7 @@ namespace Network
 
             if (!await ClientSingleton.instance.gameManager.StartLanClientAsync())
             {
-                ConnectionFeedback.Report($"Não foi possível conectar a {ip}:{portNumber}. Verifique o IP, a porta e o firewall do host.");
+                ConnectionFeedback.Report(MenuText.Get("LanConnectFailed", $"{ip}:{portNumber}"));
                 return false;
             }
 
@@ -134,13 +134,13 @@ namespace Network
 
             if (string.IsNullOrEmpty(value))
             {
-                ConnectionFeedback.Report("Digite a porta da partida (ex.: 7777).");
+                ConnectionFeedback.Report(MenuText.Get("PortEmpty"));
                 return false;
             }
 
             if (!ushort.TryParse(value, out portNumber) || portNumber == 0)
             {
-                ConnectionFeedback.Report($"Porta inválida: '{value}'. Use um número entre 1 e 65535.");
+                ConnectionFeedback.Report(MenuText.Get("PortInvalid", value));
                 return false;
             }
 
@@ -153,13 +153,13 @@ namespace Network
 
             if (string.IsNullOrEmpty(ip))
             {
-                ConnectionFeedback.Report("Digite o IP de quem criou a partida (ex.: 192.168.0.10).");
+                ConnectionFeedback.Report(MenuText.Get("IpEmpty"));
                 return false;
             }
 
             if (!IsValidIPv4(ip))
             {
-                ConnectionFeedback.Report($"IP inválido: '{ip}'. Use o formato 0.0.0.0 (ex.: 192.168.0.10).");
+                ConnectionFeedback.Report(MenuText.Get("IpInvalid", ip));
                 return false;
             }
 

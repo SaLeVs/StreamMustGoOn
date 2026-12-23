@@ -29,13 +29,9 @@ public class OptionsMenuManager : MonoBehaviour
     [SerializeField] private Slider donationTtsVolumeSlider;
     [SerializeField] private TextMeshProUGUI donationTtsVolumeValueText;
     [SerializeField] private TextMeshProUGUI donationTtsToggleText;
-    [SerializeField] private string donationTtsOnLabel = "LER DOAÇÕES: SIM";
-    [SerializeField] private string donationTtsOffLabel = "LER DOAÇÕES: NÃO";
 
     [Tooltip("Optional: the label of a button that runs ToggleMicTest, for a device panel that is always on screen.")]
     [SerializeField] private TextMeshProUGUI micTestButtonText;
-    [SerializeField] private string startMicTestLabel = "TESTAR MICROFONE";
-    [SerializeField] private string stopMicTestLabel = "PARAR TESTE";
 
     [SerializeField] private Slider brightnessSlider;
     [SerializeField] private TextMeshProUGUI brightnessValueText;
@@ -127,6 +123,14 @@ public class OptionsMenuManager : MonoBehaviour
         UpdateBrightnessText(_brightness);
 
         SensibilitySlider_OnSensibilityChanged(_sensibility);
+
+        MenuText.LanguageChanged += MenuText_OnLanguageChanged;
+    }
+
+    private void MenuText_OnLanguageChanged()
+    {
+        UpdateDonationTtsToggleText();
+        UpdateMicTestText();
     }
 
     public void SensibilitySlider_OnSensibilityChanged(float sensibilityValue)
@@ -178,7 +182,7 @@ public class OptionsMenuManager : MonoBehaviour
     {
         if (donationTtsToggleText == null) return;
 
-        donationTtsToggleText.SetText(VoiceChatSettings.DonationTtsEnabled ? donationTtsOnLabel : donationTtsOffLabel);
+        donationTtsToggleText.SetText(MenuText.Get(VoiceChatSettings.DonationTtsEnabled ? "OptionsReadDonationsOn" : "OptionsReadDonationsOff"));
     }
     
     public void BrightnessSlider_OnValueChanged(float value)
@@ -329,7 +333,7 @@ public class OptionsMenuManager : MonoBehaviour
     {
         if (micTestButtonText == null) return;
 
-        micTestButtonText.SetText(_isMicTestRunning ? stopMicTestLabel : startMicTestLabel);
+        micTestButtonText.SetText(MenuText.Get(_isMicTestRunning ? "OptionsMicTestStop" : "OptionsMicTestStart"));
     }
     
     public void OpenCreditsPanel()
@@ -356,6 +360,8 @@ public class OptionsMenuManager : MonoBehaviour
 
     private void OnDisable()
     {
+        MenuText.LanguageChanged -= MenuText_OnLanguageChanged;
+
         // However the options were closed — Fechar, the pause closing, a scene change — a running
         // test hands the mic back to the lobby or the match.
         StopMicTest();

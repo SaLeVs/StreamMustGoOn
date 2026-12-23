@@ -173,7 +173,7 @@ namespace Network
             {
                 // A warning, not an error: the menu shows the reason, so it must not pop up as a toast too.
                 Debug.LogWarning($"Lobby: could not create a lobby. {exception}");
-                ConnectionFeedback.Report(DescribeServiceError(exception) ?? "Não foi possível criar a partida. Tente de novo.");
+                ConnectionFeedback.Report(DescribeServiceError(exception) ?? MenuText.Get("NoticeCreateFailedRetry"));
                 return false;
             }
 
@@ -240,7 +240,7 @@ namespace Network
             if (lobby.Data != null && lobby.Data.TryGetValue("StartGame", out DataObject startGame) && startGame.Value == "1")
             {
                 await TryRemoveSelfAsync(lobby.Id);
-                ConnectionFeedback.Report("Essa partida já começou. Peça um código novo para quem criou.");
+                ConnectionFeedback.Report(MenuText.Get("MatchStarted"));
                 return false;
             }
 
@@ -275,21 +275,21 @@ namespace Network
                     case LobbyExceptionReason.LobbyNotFound:
                     case LobbyExceptionReason.EntityNotFound:
                     case LobbyExceptionReason.InvalidJoinCode:
-                        return "Partida não encontrada. Confira o código e tente de novo.";
+                        return MenuText.Get("MatchNotFound");
 
                     case LobbyExceptionReason.ValidationError:
                     case LobbyExceptionReason.BadRequest:
-                        return "Código inválido. Confira o código e tente de novo.";
+                        return MenuText.Get("CodeInvalid");
 
                     case LobbyExceptionReason.LobbyFull:
-                        return "Essa partida já está cheia.";
+                        return MenuText.Get("MatchFull");
 
                     case LobbyExceptionReason.LobbyLocked:
-                        return "Essa partida não está aceitando novos jogadores.";
+                        return MenuText.Get("MatchLocked");
                 }
             }
 
-            return DescribeServiceError(exception) ?? "Não foi possível entrar na partida. Tente de novo.";
+            return DescribeServiceError(exception) ?? MenuText.Get("NoticeJoinFailed");
         }
 
         /// <summary>Failures that are not about one lobby in particular. Null when it is none of them.</summary>
@@ -300,7 +300,7 @@ namespace Network
             switch (lobbyException.Reason)
             {
                 case LobbyExceptionReason.RateLimited:
-                    return "Muitas tentativas seguidas. Espere alguns segundos e tente de novo.";
+                    return MenuText.Get("ServiceRateLimited");
 
                 case LobbyExceptionReason.NetworkError:
                 case LobbyExceptionReason.RequestTimeOut:
@@ -308,7 +308,7 @@ namespace Network
                 case LobbyExceptionReason.GatewayTimeout:
                 case LobbyExceptionReason.BadGateway:
                 case LobbyExceptionReason.InternalServerError:
-                    return "Sem resposta do serviço de partidas. Verifique sua internet e tente de novo.";
+                    return MenuText.Get("ServiceNoAnswer");
 
                 default:
                     return null;

@@ -25,15 +25,8 @@ namespace UI
         [SerializeField] private Toggle muteToggle;
 
         private Unity.Services.Lobbies.Models.Player _player;
-        private const string HOST_TAG = "ANFITRIÃO";
         private const string USER_DATA_KEY = "UserData";
         private const string READY_KEY = "Ready";
-
-        private const string PLAYER_INFO_PLACEHOLDER =
-            "Este profissional tem o direito de gravar cenas de baixa qualidade, " +
-            "usar materiais duvidosos e tentar explorar o teatro em benefício da audiência e do regulamento.";
-
-        private const string PLAYER_NULL_INFO = "AGUARDANDO...";
 
         // Same scale as the pause menu's sliders: Vivox's -50..50, 0 unchanged.
         private const int MIN_VOLUME = -50;
@@ -81,7 +74,7 @@ namespace UI
 
         private UserData ParseUserData(Unity.Services.Lobbies.Models.Player player)
         {
-            string fallbackName = $"Jogador {player.Id[..4]}";
+            string fallbackName = MenuText.Get("LobbyPlayerFallback", player.Id[..4]);
 
             if (player.Data != null && player.Data.TryGetValue(USER_DATA_KEY, out PlayerDataObject data))
             {
@@ -105,8 +98,8 @@ namespace UI
         {
             if (playerInfoText == null) return;
 
-            playerInfoText.text = string.IsNullOrEmpty(userData.description) ? PLAYER_INFO_PLACEHOLDER : userData.description;
-            playerHost.text = isHost ? HOST_TAG : "CONVIDADO";
+            playerInfoText.text = string.IsNullOrEmpty(userData.description) ? MenuText.Get("LobbyPlayerInfo") : userData.description;
+            playerHost.text = MenuText.Get(isHost ? "LobbyHost" : "LobbyGuest");
         }
 
         private void SetReadyStatus(Unity.Services.Lobbies.Models.Player player, UserData userData)
@@ -141,7 +134,7 @@ namespace UI
         public void SetEmpty()
         {
             Initialize();
-            playerNameText.text = PLAYER_NULL_INFO;
+            playerNameText.text = MenuText.Get("LobbyWaiting");
 
             if (playerInfoText != null)
                 playerInfoText.text = "";

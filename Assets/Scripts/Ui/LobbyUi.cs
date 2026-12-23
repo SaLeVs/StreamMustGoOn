@@ -17,9 +17,9 @@ namespace UI
         
         
         private bool _isPlayerReady;
-        private const string PLAYER_READY = "PRONTO";
-        private const string PLAYER_NOT_READY = "NÃO PRONTO";
-        private const string HOST_START = "INICIAR";
+        private const string PLAYER_READY = "LobbyReady";
+        private const string PLAYER_NOT_READY = "LobbyNotReady";
+        private const string HOST_START = "LobbyStart";
         
         private bool _isBusy;
 
@@ -27,6 +27,7 @@ namespace UI
         {
             Lobby.instance.OnJoinedLobby += LobbyManager_OnPlayerJoinedInLobby;
             Lobby.instance.OnLobbyUpdated += LobbyManager_OnLobbyRefresh;
+            MenuText.LanguageChanged += RefreshLobbyInfo;
 
             // The menu opens this panel only after the lobby is joined, so the join event has already fired.
             RefreshLobbyInfo();
@@ -81,7 +82,7 @@ namespace UI
                 return;
             }
 
-            startButtonText.text = Lobby.instance.IsHost() ? HOST_START : (_isPlayerReady ? PLAYER_NOT_READY : PLAYER_READY);
+            startButtonText.text = MenuText.Get(Lobby.instance.IsHost() ? HOST_START : (_isPlayerReady ? PLAYER_NOT_READY : PLAYER_READY));
         }
         
         public async void StartGameButton()
@@ -134,6 +135,7 @@ namespace UI
             // or the match starting, is when they are done moving.
             PlayerPrefs.Save();
 
+            MenuText.LanguageChanged -= RefreshLobbyInfo;
             Lobby.instance.OnJoinedLobby -= LobbyManager_OnPlayerJoinedInLobby;
             Lobby.instance.OnLobbyUpdated -= LobbyManager_OnLobbyRefresh;
         }
