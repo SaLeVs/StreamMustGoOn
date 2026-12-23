@@ -13,8 +13,12 @@ MonoBehaviour:
   m_Name: MenuAndOptions Shared Data
   m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
   m_TableCollectionName: MenuAndOptions
-  m_TableCollectionNameGuidString: 00000000000000000000000000000000
-  m_Entries: []
+  m_TableCollectionNameGuidString: 6e8b838f28399ea4a9e63ef9f935b8f7
+  m_Entries:
+  - m_Id: 385575017476096
+    m_Key: LoadingLive
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:
