@@ -110,7 +110,7 @@ namespace Tutorial
         /// <summary>Troca o objetivo. <paramref name="step"/> começa em 1.</summary>
         public void SetObjective(int step, int total, string title, string objective)
         {
-            _step.text = $"PASSO {step}/{total}  ·  {title.ToUpperInvariant()}";
+            _step.text = TutorialText.Get("HudStep", step, total, title.ToUpperInvariant());
             _objective.text = objective;
             _progress.fillAmount = total > 0 ? Mathf.Clamp01((step - 1f) / total) : 0f;
             _pulse = 1f;

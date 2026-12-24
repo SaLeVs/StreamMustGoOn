@@ -1,0 +1,1143 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Tutorial_es
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: es
+  m_SharedData: {fileID: 11400000, guid: fc5f023c5ab319b4093919158b675365, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 805122048
+    m_Localized: clic izquierdo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287872
+    m_Localized: clic derecho
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287873
+    m_Localized: clic central
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287874
+    m_Localized: Espacio
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287875
+    m_Localized: "PASO {0}/{1}  \xB7  {2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287876
+    m_Localized: Movimiento
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287877
+    m_Localized: Agacharse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287878
+    m_Localized: Linterna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287879
+    m_Localized: Chat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287880
+    m_Localized: "Objetos y bater\xEDa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287881
+    m_Localized: Puertas
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287882
+    m_Localized: Audiencia
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287883
+    m_Localized: "Misi\xF3n y puzle"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287884
+    m_Localized: "Misi\xF3n de grabaci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287885
+    m_Localized: "Donaci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287886
+    m_Localized: Luces
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287887
+    m_Localized: Huir del monstruo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287888
+    m_Localized: Lee el chat, a la derecha de la pantalla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287889
+    m_Localized: Lee el chat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287890
+    m_Localized: 'Lee el chat: la puerta se abre cuando terminen los mensajes'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287891
+    m_Localized: "\xA1La puerta se abri\xF3! Ve a la siguiente sala"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287892
+    m_Localized: "\xA1Hola! Soy S4lev."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287893
+    m_Localized: "holaa, \xA1soy camisolinha!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287894
+    m_Localized: soy aaaquerodormir, hola
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287895
+    m_Localized: "y yo soy tutujooj, \xA1buenas!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287896
+    m_Localized: "Te ense\xF1aremos a jugar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287897
+    m_Localized: "\xA1Presta atenci\xF3n a este chat!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287898
+    m_Localized: "Las pistas llegan por aqu\xED."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287899
+    m_Localized: "Arriba est\xE1 tu tarea."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287900
+    m_Localized: Camina hasta la marca amarilla del suelo con {move}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287901
+    m_Localized: Camina con {move}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287902
+    m_Localized: Ve hasta la marca amarilla.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287903
+    m_Localized: "Est\xE1 en el centro de la sala."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287904
+    m_Localized: Solo camina hacia adelante.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287905
+    m_Localized: "\xA1Bien, perfecto!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287906
+    m_Localized: "\xBFVes la luz sobre la puerta?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287907
+    m_Localized: "Roja: a\xFAn no puedes pasar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287908
+    m_Localized: 'Verde: se abre sola.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287909
+    m_Localized: Se abre al terminar el chat.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287910
+    m_Localized: "\xA1As\xED que lee con calma!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287911
+    m_Localized: "Mant\xE9n {run} y corre hasta el final del pasillo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287912
+    m_Localized: "Mant\xE9n {run} para correr."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287913
+    m_Localized: Corre al final del pasillo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287914
+    m_Localized: "Mant\xE9n {run} y {forward} juntos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287915
+    m_Localized: Corre hasta la cinta amarilla.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287916
+    m_Localized: "\xBFCaminaste? Ahora corre."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287917
+    m_Localized: "Correr es r\xE1pido."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287918
+    m_Localized: Pero hace ruido.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287919
+    m_Localized: "En la partida, \xA1te oye!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287920
+    m_Localized: "Mant\xE9n {crouch} para agacharte"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287921
+    m_Localized: "Ag\xE1chate con {crouch}."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287922
+    m_Localized: Mantenla, no solo la pulses.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287923
+    m_Localized: "Agachado vas m\xE1s lento."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287924
+    m_Localized: Pero haces menos ruido.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287925
+    m_Localized: "Ag\xE1chate ({crouch}) y pasa por debajo del conducto de aire"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287926
+    m_Localized: De pie no se puede pasar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287927
+    m_Localized: Pasa por debajo del conducto.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287928
+    m_Localized: "Mant\xE9n {crouch} hasta pasar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287929
+    m_Localized: "Ag\xE1chate antes de llegar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287930
+    m_Localized: "Ahora pasa por debajo de la mesa (mant\xE9n {crouch})"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287931
+    m_Localized: "Ahora la mesa, m\xE1s baja."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482176
+    m_Localized: Solo se pasa agachado.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482177
+    m_Localized: Pasa agachado por debajo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482178
+    m_Localized: "\xA1Se aplast\xF3 tu sombrero, jaja!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482179
+    m_Localized: "Ese es el l\xEDmite: 1 metro."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482180
+    m_Localized: Por la reja de 0,8 m no cabes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482181
+    m_Localized: Pulsa {flashlight} para encender la linterna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482182
+    m_Localized: "Qu\xE9 oscuro, \xBFno?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482183
+    m_Localized: 'Pulsa {flashlight}: linterna.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482184
+    m_Localized: La tecla es {flashlight}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482185
+    m_Localized: "\xA1Enciende la linterna!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482186
+    m_Localized: "\xBFVes la barra de bater\xEDa?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482187
+    m_Localized: Encendida, se gasta.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482188
+    m_Localized: "Ap\xE1gala si no la necesitas."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482189
+    m_Localized: Encuentra la salida de la sala oscura
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482190
+    m_Localized: Ahora encuentra la salida.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482191
+    m_Localized: Busca la luz verde.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482192
+    m_Localized: "Est\xE1 en la pared del fondo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482193
+    m_Localized: A la derecha, al fondo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482194
+    m_Localized: Este es el chat del directo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482195
+    m_Localized: La gente reacciona a todo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482196
+    m_Localized: Pulsa {chat} para ocultar el chat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482197
+    m_Localized: Pulsa {chat} para ocultarlo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482198
+    m_Localized: La tecla es {chat}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065088
+    m_Localized: Pulsa {chat} otra vez para recuperar el chat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065089
+    m_Localized: Pulsa {chat} para que vuelva.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065090
+    m_Localized: Sin chat te pierdes pistas.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065091
+    m_Localized: "\xA1Eso, volvi\xF3 el chat!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065092
+    m_Localized: "Encuentra el bot\xF3n oculto que abre la siguiente puerta (el chat
+      ayuda)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065093
+    m_Localized: "Hay un bot\xF3n oculto aqu\xED."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065094
+    m_Localized: Abre la siguiente puerta.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065095
+    m_Localized: "Busca detr\xE1s de las cosas."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065096
+    m_Localized: "\xA1Mira detr\xE1s del casillero!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065097
+    m_Localized: "Rinc\xF3n, tras el casillero."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065098
+    m_Localized: "Bot\xF3n: {interact}."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065099
+    m_Localized: "\xBFVes? Si dudas, mira el chat."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065100
+    m_Localized: Siempre hay alguien que sabe.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065101
+    m_Localized: Apunta a la pila sobre la mesa y usa {interact} para recogerla
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065102
+    m_Localized: Hay una pila en la mesa.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065103
+    m_Localized: 'En la pila: {interact}.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065104
+    m_Localized: "Ac\xE9rcate y apunta a la pila."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065105
+    m_Localized: Se le marca el contorno.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065106
+    m_Localized: Pulsa {0} para sostener la pila
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065107
+    m_Localized: Fue a tu inventario.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065108
+    m_Localized: 'Son 4 espacios: teclas 1 a 4.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065109
+    m_Localized: Pulsa {0} para sostenerla.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065110
+    m_Localized: "Pulsa el n\xFAmero del espacio."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065111
+    m_Localized: Usa {use} para poner la pila en la linterna
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065112
+    m_Localized: "\xDAsala: {use}."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065113
+    m_Localized: Eso recarga la linterna.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065114
+    m_Localized: "Sost\xE9n la pila y \xFAsala."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065115
+    m_Localized: "\xA1Bater\xEDa llena!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065116
+    m_Localized: "Apunta a la caja que est\xE1 sobre el ba\xFAl de metal"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065117
+    m_Localized: No todo se puede recoger.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065118
+    m_Localized: "Apunta a la caja del ba\xFAl."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065119
+    m_Localized: La caja junto a la mesa.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065120
+    m_Localized: "Solo ap\xFAntale, sin tomarla."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065121
+    m_Localized: "\xBFVes? Contorno rojo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065122
+    m_Localized: Y dice NO DISPONIBLE.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065123
+    m_Localized: "Es la misi\xF3n de otro jugador."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065124
+    m_Localized: "Solo el due\xF1o puede tomarla."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065125
+    m_Localized: Mira el estante de OBJETOS PERDIDOS, en la pared izquierda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065126
+    m_Localized: "\xBFVes el estante con el cartel?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065127
+    m_Localized: En la pared izquierda.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065128
+    m_Localized: Cerca de la entrada.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065129
+    m_Localized: Es OBJETOS PERDIDOS.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065130
+    m_Localized: "Ah\xED va lo de quien muere."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065131
+    m_Localized: "Los disquetes tambi\xE9n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065132
+    m_Localized: Cualquiera puede recogerlos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065133
+    m_Localized: Intenta abrir la puerta de la izquierda ({interact})
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065134
+    m_Localized: Abre con {interact}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065135
+    m_Localized: Prueba la de la izquierda.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065136
+    m_Localized: La izquierda. Apunta y usa.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065137
+    m_Localized: Se sacude, pero no abre.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065138
+    m_Localized: El monstruo la sujeta.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065139
+    m_Localized: Abre la puerta de la derecha ({interact})
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065140
+    m_Localized: Prueba la de la derecha.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065141
+    m_Localized: 'Derecha: {interact}.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065142
+    m_Localized: "Pasa y cierra la puerta detr\xE1s de ti ({interact})"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065143
+    m_Localized: Ahora pasa por ella.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065144
+    m_Localized: "Y ci\xE9rrala detr\xE1s de ti."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065145
+    m_Localized: Mira la puerta y usa otra vez.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065146
+    m_Localized: "\xA1Cierra la puerta!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065147
+    m_Localized: Una puerta cerrada ayuda.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065148
+    m_Localized: El monstruo debe forzarla.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065149
+    m_Localized: "Graba un objeto con el ojo: mantenlo en c\xE1mara hasta que se
+      registre"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065150
+    m_Localized: "\xBFVes los OJOS en los objetos?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065151
+    m_Localized: "Es lo que el p\xFAblico quiere."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065152
+    m_Localized: Mira uno por 3 segundos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065153
+    m_Localized: "Ac\xE9rcate a unos 5 metros."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065154
+    m_Localized: "D\xE9jalo en el centro."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065155
+    m_Localized: "\xA1El ojo se puso ROJO!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065156
+    m_Localized: Su audiencia ya cuenta.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065157
+    m_Localized: "Graba un objeto m\xE1s, uno diferente"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065158
+    m_Localized: Graba otro objeto distinto.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065159
+    m_Localized: "La espada o la m\xE1scara."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065160
+    m_Localized: La salida pide 75% audiencia.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065161
+    m_Localized: "Lee la misi\xF3n en el panel"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065162
+    m_Localized: "\xA1Lleg\xF3 una misi\xF3n!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065163
+    m_Localized: En el panel de la esquina.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065164
+    m_Localized: "El T\xCDTULO dice qu\xE9 es."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065165
+    m_Localized: "La PISTA dice c\xF3mo resolverla."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065166
+    m_Localized: Pulsa {missions} para ocultar y mostrar el panel de misiones
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065167
+    m_Localized: '{missions} oculta el panel.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065168
+    m_Localized: La tecla es {missions}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065169
+    m_Localized: Pulsa {missions} otra vez.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065170
+    m_Localized: "Sin \xE9l no ves la misi\xF3n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065171
+    m_Localized: "La misi\xF3n es \"{0}\"."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065172
+    m_Localized: 'La pista: tubos torcidos.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065173
+    m_Localized: Es la pared de la derecha.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065174
+    m_Localized: 'En el tubo: {interact}.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065175
+    m_Localized: Cada vez gira un poco.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065176
+    m_Localized: Empieza por un extremo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065177
+    m_Localized: Sigue pieza por pieza.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065178
+    m_Localized: Arriba se cuentan los buenos.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065179
+    m_Localized: Mira los tubos de la mesa.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065180
+    m_Localized: "\xA1Misi\xF3n cumplida!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065181
+    m_Localized: Desaparece del panel.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065182
+    m_Localized: Gira los tubos de la pared ({interact}) hasta completar el camino 
+      ({0}/{1} en su lugar)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065183
+    m_Localized: "Lee la misi\xF3n principal en el panel"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065184
+    m_Localized: "\xA1Lleg\xF3 la MISI\xD3N PRINCIPAL!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065185
+    m_Localized: Graba al monstruo en escena.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065186
+    m_Localized: 'El escenario: siguiente sala.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065187
+    m_Localized: "P\xE1rate en la marca del suelo y graba al monstruo en el escenario
+      (en el centro de la pantalla)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065188
+    m_Localized: "Calma, est\xE1 congelado."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065189
+    m_Localized: "Solo aqu\xED en el tutorial, jaja"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065190
+    m_Localized: 'La pista: marca en el suelo.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065191
+    m_Localized: "Hay una X amarilla ah\xED."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065192
+    m_Localized: "\xA1Graba al monstruo desde ah\xED!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065193
+    m_Localized: Monstruo en el centro.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065194
+    m_Localized: "Qu\xE9date a menos de 10 metros."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065195
+    m_Localized: Escenario y monstruo a la vez.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065196
+    m_Localized: "\xA1GRABADO!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065197
+    m_Localized: "Misi\xF3n principal cumplida."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065198
+    m_Localized: 'Eso + audiencia: la salida.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065199
+    m_Localized: "Lee el pedido de la donaci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065200
+    m_Localized: "\xA1EPA, una DONACI\xD3N!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065201
+    m_Localized: "No lleg\xF3 la donaci\xF3n, sigamos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065202
+    m_Localized: La tarjeta muestra el pedido.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065203
+    m_Localized: "Cumple la donaci\xF3n: graba al monstruo 5 segundos ({donate} muestra
+      los pedidos)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065204
+    m_Localized: Pide grabar al monstruo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065205
+    m_Localized: "Gr\xE1balo 5 segundos."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065206
+    m_Localized: La barra se va llenando.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065207
+    m_Localized: "Mantenlo en c\xE1mara."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065208
+    m_Localized: Hasta llenar la barra.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065209
+    m_Localized: "\xA1Donaci\xF3n cumplida!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065210
+    m_Localized: 'Luego, {donate}: los pedidos.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065211
+    m_Localized: Algunas piden un GRITO.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065212
+    m_Localized: "Ah\xED usas tu micr\xF3fono, jaja"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065213
+    m_Localized: "\xA1Gr\xE1bame al monstruo 5 segunditos, por favor!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065214
+    m_Localized: "\xA1Se fue la luz! Encuentra el cuadro el\xE9ctrico y \xFAsalo
+      para restablecerla"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065215
+    m_Localized: "\xA1Uy, se fue la luz!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065216
+    m_Localized: El monstruo apaga las luces.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065217
+    m_Localized: 'Enciende la linterna: {flashlight}.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065218
+    m_Localized: "Busca el CUADRO EL\xC9CTRICO."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065219
+    m_Localized: Es una caja gris en la pared.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065220
+    m_Localized: "Est\xE1 en la pared izquierda."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065221
+    m_Localized: "En \xE9l: {interact}."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065222
+    m_Localized: "\xA1Volvi\xF3 la luz!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065223
+    m_Localized: En la partida cambia de lugar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065224
+    m_Localized: "\xDAltima lecci\xF3n: \xA1HUIR!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065225
+    m_Localized: En la partida anda suelto.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065226
+    m_Localized: Te encuentra con la vista.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065227
+    m_Localized: Y por el ruido que haces.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065228
+    m_Localized: "Se abrir\xE1 la puerta del fondo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065229
+    m_Localized: "Si la cruzas, \xE9l despierta."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065230
+    m_Localized: "\xA1Corre hasta la SALIDA!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065231
+    m_Localized: "\xA1Corre por la puerta del fondo del escenario hasta la SALIDA!
+      ({run} para correr)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065232
+    m_Localized: "\xA1Por la puerta de luz verde!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065233
+    m_Localized: "\xA1Corre hasta la SALIDA! ({run} para correr \xB7 cierra las puertas
+      detr\xE1s de ti)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065234
+    m_Localized: Sigue el pasillo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065235
+    m_Localized: Sigue los carteles de SALIDA.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065236
+    m_Localized: "\xA1Tutorial completado!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065237
+    m_Localized: "\xA1SOBREVIVISTE!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065238
+    m_Localized: Tutorial completado.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065239
+    m_Localized: '{pause}: pausa y opciones.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065240
+    m_Localized: "\xA1buen directo!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065241
+    m_Localized: "\xA1buena suerte!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065242
+    m_Localized: "\xA1chao chao!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065243
+    m_Localized: "En la partida: haz tus misiones, graba cosas para la audiencia,
+      cumple las donaciones, completa la misi\xF3n principal y huye por la salida
+      antes de que el monstruo te atrape."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065244
+    m_Localized: "Volver al men\xFA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065245
+    m_Localized: Jugar de nuevo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065246
+    m_Localized: "Esa puerta a\xFAn no abre."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065247
+    m_Localized: Se abre al terminar el chat.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065248
+    m_Localized: "\xA1Uf! Aqu\xED no mueres."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065249
+    m_Localized: "En la partida, \xA1cuidado!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065250
+    m_Localized: "\xA1Te atrap\xF3! \xA1CORRE!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065251
+    m_Localized: En la partida, quita vida.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065252
+    m_Localized: "\xA1Vamos otra vez!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065253
+    m_Localized: Corre y cierra las puertas.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065254
+    m_Localized: Pulsar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065255
+    m_Localized: Girar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065256
+    m_Localized: Restablecer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065257
+    m_Localized: "La escena del tutorial no est\xE1 en los Build Settings."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065258
+    m_Localized: "<b>1 \xB7 MOVIMIENTO</b>\n<size=60%>caminar \xB7 correr</size>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065259
+    m_Localized: "<b>2 \xB7 AGACHARSE</b>\n<size=60%>pasar por debajo</size>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065260
+    m_Localized: "<b>3 \xB7 LINTERNA</b>\n<size=60%>busca la salida</size>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065261
+    m_Localized: "<b>4 \xB7 CHAT</b>\n<size=60%>el chat te ayuda</size>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065262
+    m_Localized: "<b>5 \xB7 OBJETOS Y BATER\xCDA</b>\n<size=60%>recoger \xB7 sostener
+      \xB7 usar</size>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065263
+    m_Localized: "<b>6 \xB7 PUERTAS</b>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065264
+    m_Localized: "<b>7 \xB7 AUDIENCIA</b>\n<size=60%>graba lo que tiene ojo</size>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065265
+    m_Localized: "<b>8 \xB7 MISI\xD3N Y PUZLE</b>\n<size=60%>lee \xB7 interpreta
+      \xB7 resuelve</size>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065266
+    m_Localized: "<b>9 \xB7 GRABACI\xD3N</b>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065267
+    m_Localized: "CONDUCTO \xB7 1,3 m\n<size=70%>pasa agachado</size>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065268
+    m_Localized: "MESA \xB7 1 m\n<size=70%>agachado, el sombrero se aplasta</size>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065269
+    m_Localized: "REJA \xB7 0,8 m\n<size=70%>ni agachado: es el l\xEDmite</size>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065270
+    m_Localized: "\xBFTRABADA?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065271
+    m_Localized: ABIERTA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065272
+    m_Localized: ESCENARIO PRINCIPAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065273
+    m_Localized: "CUADRO EL\xC9CTRICO"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065274
+    m_Localized: <b>SALIDA</b>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065275
+    m_Localized: SALIDA >>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065276
+    m_Localized: << SALIDA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065277
+    m_Localized: "CAMINA HASTA AQU\xCD"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065278
+    m_Localized: "CORRE HASTA AQU\xCD"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065279
+    m_Localized: PILA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065280
+    m_Localized: "MARCA DE GRABACI\xD3N"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

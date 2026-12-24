@@ -485,6 +485,12 @@
             "sceneName": "MicSetup"
         },
         {
+            "colors": [],
+            "styles": [],
+            "showComponents": [],
+            "sceneName": "Netbootstrap"
+        },
+        {
             "colors": [
                 {
                     "objID": "MainMenu_MANAGERS_0",
@@ -515,12 +521,6 @@
             ],
             "showComponents": [],
             "sceneName": "MainMenu"
-        },
-        {
-            "colors": [],
-            "styles": [],
-            "showComponents": [],
-            "sceneName": "Netbootstrap"
         }
     ]
 }

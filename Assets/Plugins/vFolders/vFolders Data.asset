@@ -235,6 +235,7 @@ MonoBehaviour:
     - b4ca1d9ae06f80c4ebb50f7caac51550
     - 8d9196466e1d6844298a3d1af40a1e97
     - 701438220ad09244d86b8aff7cfd3c03
+    - 2f5228b29a63f454ab147c4e2cfa0a0e
     values:
     - iconNameOrGuid: TextAsset Icon
       colorIndex: 1
@@ -1118,6 +1119,10 @@ MonoBehaviour:
       isColorRecursive: 0
     - iconNameOrGuid: 
       colorIndex: 3
+      isIconRecursive: 0
+      isColorRecursive: 0
+    - iconNameOrGuid: 
+      colorIndex: 8
       isIconRecursive: 0
       isColorRecursive: 0
   bookmarks:

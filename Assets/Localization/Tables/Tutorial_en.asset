@@ -1,0 +1,1139 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Tutorial_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: fc5f023c5ab319b4093919158b675365, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 805122048
+    m_Localized: left click
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287872
+    m_Localized: right click
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287873
+    m_Localized: middle click
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287874
+    m_Localized: Space
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287875
+    m_Localized: "STEP {0}/{1}  \xB7  {2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287876
+    m_Localized: Movement
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287877
+    m_Localized: Crouching
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287878
+    m_Localized: Flashlight
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287879
+    m_Localized: Chat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287880
+    m_Localized: Items and battery
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287881
+    m_Localized: Doors
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287882
+    m_Localized: Audience
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287883
+    m_Localized: Mission and puzzle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287884
+    m_Localized: Recording mission
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287885
+    m_Localized: Donation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287886
+    m_Localized: Lights
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287887
+    m_Localized: Escape the monster
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287888
+    m_Localized: Read the chat, on the right side of the screen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287889
+    m_Localized: Read the chat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287890
+    m_Localized: 'Read the chat: the door opens when the messages end'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287891
+    m_Localized: The door is open! Go to the next room
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287892
+    m_Localized: Hi! S4lev here.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287893
+    m_Localized: hiii, camisolinha here!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287894
+    m_Localized: it's aaaquerodormir, hi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287895
+    m_Localized: and I'm tutujooj, yo!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287896
+    m_Localized: We'll teach you how to play.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287897
+    m_Localized: Keep an eye on this chat!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287898
+    m_Localized: The tips show up here.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287899
+    m_Localized: Your task is at the top.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287900
+    m_Localized: Walk to the yellow mark on the floor with {move}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287901
+    m_Localized: Walk with {move}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287902
+    m_Localized: Go to the yellow mark.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287903
+    m_Localized: It's mid-room, on the floor.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287904
+    m_Localized: Just walk forward.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287905
+    m_Localized: Nice, well walked!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287906
+    m_Localized: See the light above the door?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287907
+    m_Localized: 'Red: you can''t pass yet.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287908
+    m_Localized: 'Green: it opens by itself.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287909
+    m_Localized: It opens when the chat ends.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287910
+    m_Localized: So take your time reading!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287911
+    m_Localized: Hold {run} and run to the end of the hallway
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287912
+    m_Localized: Hold {run} to run.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287913
+    m_Localized: Run to the end of the hall.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287914
+    m_Localized: Hold {run} and {forward} together.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287915
+    m_Localized: Run to the yellow tape.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287916
+    m_Localized: Walked? Now run a little.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287917
+    m_Localized: Running is fast.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287918
+    m_Localized: But it makes noise.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287919
+    m_Localized: In a match, the monster hears!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287920
+    m_Localized: Hold {crouch} to crouch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287921
+    m_Localized: Hold {crouch} to crouch.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287922
+    m_Localized: Hold it, don't just tap.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287923
+    m_Localized: You move slowly crouched.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287924
+    m_Localized: But you make less noise.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287925
+    m_Localized: Crouch ({crouch}) and go under the air duct
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287926
+    m_Localized: You can't pass standing up.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287927
+    m_Localized: Go under the duct.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287928
+    m_Localized: Hold {crouch} until you pass.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287929
+    m_Localized: Crouch before you reach it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287930
+    m_Localized: Now go under the table (hold {crouch})
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287931
+    m_Localized: Now the table, it's lower.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482176
+    m_Localized: You only fit crouched.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482177
+    m_Localized: Go under it, crouched.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482178
+    m_Localized: It even squashed your hat, lol
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482179
+    m_Localized: 'That''s the limit: 1 meter.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482180
+    m_Localized: The 0.8 m grate won't work.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482181
+    m_Localized: Press {flashlight} to turn on the flashlight
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482182
+    m_Localized: Pretty dark, huh?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482183
+    m_Localized: Press {flashlight} for the light.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482184
+    m_Localized: The key is {flashlight}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482185
+    m_Localized: Turn on the flashlight!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482186
+    m_Localized: See the battery bar?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482187
+    m_Localized: It drains while it's on.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482188
+    m_Localized: Turn it off when not needed.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482189
+    m_Localized: Find the way out of the dark room
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482190
+    m_Localized: Now find the way out.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482191
+    m_Localized: Look for the green light.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482192
+    m_Localized: It's on the back wall.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482193
+    m_Localized: On the right, at the back.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482194
+    m_Localized: This is the stream chat.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482195
+    m_Localized: People react to what happens.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482196
+    m_Localized: Press {chat} to hide the chat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482197
+    m_Localized: Press {chat} to hide it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482198
+    m_Localized: The key is {chat}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065088
+    m_Localized: Press {chat} again to bring the chat back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065089
+    m_Localized: Press {chat} to bring it back.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065090
+    m_Localized: No chat, no tips.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065091
+    m_Localized: Yes, the chat is back!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065092
+    m_Localized: Find the hidden button that opens the next door (the chat helps)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065093
+    m_Localized: There's a hidden button here.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065094
+    m_Localized: It opens the next door.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065095
+    m_Localized: Look behind things.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065096
+    m_Localized: Look behind the locker!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065097
+    m_Localized: Corner, behind the locker.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065098
+    m_Localized: 'On the button: {interact}.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065099
+    m_Localized: See? If stuck, read the chat.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065100
+    m_Localized: Someone always knows.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065101
+    m_Localized: Aim at the battery on the table and use {interact} to pick it up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065102
+    m_Localized: See the battery on the table?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065103
+    m_Localized: 'On the battery: {interact}.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065104
+    m_Localized: Get close and aim at it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065105
+    m_Localized: It gets an outline.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065106
+    m_Localized: Press {0} to hold the battery
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065107
+    m_Localized: It went to your inventory.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065108
+    m_Localized: You have 4 slots, keys 1 to 4.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065109
+    m_Localized: Press {0} to hold it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065110
+    m_Localized: Press the slot's number.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065111
+    m_Localized: Use {use} to put the battery in the flashlight
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065112
+    m_Localized: 'Use it: {use}.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065113
+    m_Localized: It recharges the flashlight.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065114
+    m_Localized: Hold the battery and use it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065115
+    m_Localized: The battery is full!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065116
+    m_Localized: Aim at the box on top of the metal case
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065117
+    m_Localized: You can't pick up everything.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065118
+    m_Localized: Aim at the box on the case.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065119
+    m_Localized: The box next to the table.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065120
+    m_Localized: Just aim at it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065121
+    m_Localized: See? Red outline.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065122
+    m_Localized: And it says UNAVAILABLE.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065123
+    m_Localized: It's another player's mission.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065124
+    m_Localized: Only its owner can take it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065125
+    m_Localized: Look at the LOST AND FOUND shelf, on the left wall
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065126
+    m_Localized: See the shelf with the sign?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065127
+    m_Localized: On the left wall.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065128
+    m_Localized: Near the entrance door.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065129
+    m_Localized: That's the LOST AND FOUND.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065130
+    m_Localized: The dead leave items there.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065131
+    m_Localized: Floppy disks go there too.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065132
+    m_Localized: Anyone can go get them.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065133
+    m_Localized: Try to open the door on the left ({interact})
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065134
+    m_Localized: 'Open: {interact}.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065135
+    m_Localized: Try the door on the left.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065136
+    m_Localized: The left one. Aim and use.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065137
+    m_Localized: It rattles but won't open.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065138
+    m_Localized: The monster is holding it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065139
+    m_Localized: Open the door on the right ({interact})
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065140
+    m_Localized: Try the door on the right.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065141
+    m_Localized: 'Right one: {interact}.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065142
+    m_Localized: Go through and close the door behind you ({interact})
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065143
+    m_Localized: Now go through it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065144
+    m_Localized: And close it behind you.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065145
+    m_Localized: Face the door and use again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065146
+    m_Localized: Close the door!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065147
+    m_Localized: A closed door helps.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065148
+    m_Localized: The monster has to force it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065149
+    m_Localized: 'Record an object with the eye: keep it on camera until it registers'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065150
+    m_Localized: See the EYES on the objects?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065151
+    m_Localized: It's what viewers want to see.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065152
+    m_Localized: Look at one for 3 seconds.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065153
+    m_Localized: Get within 5 meters of it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065154
+    m_Localized: Keep it mid-screen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065155
+    m_Localized: The eye turned RED!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065156
+    m_Localized: Its audience counted.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065157
+    m_Localized: Record one more, different object
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065158
+    m_Localized: Record another object.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065159
+    m_Localized: The sword or the mask.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065160
+    m_Localized: The exit needs 75% audience.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065161
+    m_Localized: Read the mission on the panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065162
+    m_Localized: You got a mission!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065163
+    m_Localized: It's on the corner panel.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065164
+    m_Localized: The TITLE says what it is.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065165
+    m_Localized: The HINT says how to solve it.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065166
+    m_Localized: Press {missions} to hide and show the missions panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065167
+    m_Localized: '{missions} hides the panel.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065168
+    m_Localized: The key is {missions}.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065169
+    m_Localized: Press {missions} again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065170
+    m_Localized: Without it, no mission info.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065171
+    m_Localized: The mission is "{0}".
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065172
+    m_Localized: The hint says crooked pipes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065173
+    m_Localized: It's the wall on the right.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065174
+    m_Localized: 'On a pipe: {interact}.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065175
+    m_Localized: It turns a bit each time.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065176
+    m_Localized: Start at one end of the pipe.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065177
+    m_Localized: Follow it piece by piece.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065178
+    m_Localized: The top bar counts good pipes.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065179
+    m_Localized: Check the pipes on the table.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065180
+    m_Localized: Mission complete!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065181
+    m_Localized: It leaves the panel.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065182
+    m_Localized: Turn the pipes on the wall ({interact}) until the path is whole 
+      ({0}/{1} in place)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065183
+    m_Localized: Read the main mission on the panel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065184
+    m_Localized: The MAIN MISSION is here!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065185
+    m_Localized: Record the monster on stage.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065186
+    m_Localized: The stage is in the next room.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065187
+    m_Localized: Stand on the floor mark and record the monster on stage (monster
+      mid-screen)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065188
+    m_Localized: Relax, it's frozen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065189
+    m_Localized: Only here in the tutorial, lol
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065190
+    m_Localized: The hint says a floor mark.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065191
+    m_Localized: There's a yellow X over there.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065192
+    m_Localized: Record the monster from there!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065193
+    m_Localized: Monster mid-screen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065194
+    m_Localized: Stay within 10 meters.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065195
+    m_Localized: Stage and monster on screen.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065196
+    m_Localized: RECORDED!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065197
+    m_Localized: Main mission complete.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065198
+    m_Localized: That + audience open the exit.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065199
+    m_Localized: Read the donation's request
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065200
+    m_Localized: WHOA, a DONATION!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065201
+    m_Localized: No donation came, moving on.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065202
+    m_Localized: The card shows the request.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065203
+    m_Localized: 'Fulfill the donation: record the monster for 5 seconds ({donate}
+      shows the requests)'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065204
+    m_Localized: It wants the monster on film.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065205
+    m_Localized: Record it for 5 seconds.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065206
+    m_Localized: The card's bar fills up.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065207
+    m_Localized: Keep the monster on camera.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065208
+    m_Localized: Until the bar fills up.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065209
+    m_Localized: Donation complete!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065210
+    m_Localized: Later, {donate} shows requests.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065211
+    m_Localized: Some donations want a SHOUT.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065212
+    m_Localized: That's on your microphone, lol
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065213
+    m_Localized: Film the monster for me for 5 little seconds, please!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065214
+    m_Localized: The power is out! Find the breaker box and use it to restore the
+      lights
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065215
+    m_Localized: Oops, the lights went out!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065216
+    m_Localized: The monster cuts the lights.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065217
+    m_Localized: 'Flashlight on: {flashlight}.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065218
+    m_Localized: Find the BREAKER BOX.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065219
+    m_Localized: It's a gray box on the wall.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065220
+    m_Localized: It's on the left wall.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065221
+    m_Localized: 'On the box: {interact}.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065222
+    m_Localized: Lights are back!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065223
+    m_Localized: In a match, it changes places.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065224
+    m_Localized: 'Last lesson: ESCAPE!'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065225
+    m_Localized: In a match, it roams free.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065226
+    m_Localized: It finds you by sight.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065227
+    m_Localized: And by the noise you make.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065228
+    m_Localized: The back door will open.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065229
+    m_Localized: Go through and it wakes up.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065230
+    m_Localized: Then run to the EXIT!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065231
+    m_Localized: Run through the door behind the stage to the EXIT! ({run} to run)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065232
+    m_Localized: The green light door, go!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065233
+    m_Localized: "Run to the EXIT! ({run} to run \xB7 close the doors behind you)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065234
+    m_Localized: Follow the hallway.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065235
+    m_Localized: Follow the EXIT signs.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065236
+    m_Localized: Tutorial complete!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065237
+    m_Localized: YOU SURVIVED!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065238
+    m_Localized: Tutorial complete.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065239
+    m_Localized: '{pause} pauses, opens options.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065240
+    m_Localized: have a good stream!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065241
+    m_Localized: good luck!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065242
+    m_Localized: bye bye!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065243
+    m_Localized: 'In a match: do your missions, record things for the audience, fulfill
+      donations, complete the main mission and escape through the exit before the
+      monster gets you.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065244
+    m_Localized: Back to menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065245
+    m_Localized: Play again
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065246
+    m_Localized: That door won't open yet.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065247
+    m_Localized: It opens when the chat ends.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065248
+    m_Localized: Phew! You can't die here.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065249
+    m_Localized: In a match, be careful!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065250
+    m_Localized: It got you! RUN!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065251
+    m_Localized: In a match, hits hurt you.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065252
+    m_Localized: Let's try again!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065253
+    m_Localized: Run and close the doors.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065254
+    m_Localized: Press
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065255
+    m_Localized: Turn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065256
+    m_Localized: Restore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065257
+    m_Localized: The tutorial scene is not in the Build Settings.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065258
+    m_Localized: "<b>1 \xB7 MOVEMENT</b>\n<size=60%>walk \xB7 run</size>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065259
+    m_Localized: "<b>2 \xB7 CROUCH</b>\n<size=60%>go under</size>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065260
+    m_Localized: "<b>3 \xB7 FLASHLIGHT</b>\n<size=60%>find the way out</size>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065261
+    m_Localized: "<b>4 \xB7 CHAT</b>\n<size=60%>the chat helps you</size>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065262
+    m_Localized: "<b>5 \xB7 ITEMS AND BATTERY</b>\n<size=60%>pick up \xB7 hold \xB7
+      use</size>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065263
+    m_Localized: "<b>6 \xB7 DOORS</b>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065264
+    m_Localized: "<b>7 \xB7 AUDIENCE</b>\n<size=60%>record what has an eye</size>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065265
+    m_Localized: "<b>8 \xB7 MISSION AND PUZZLE</b>\n<size=60%>read \xB7 interpret
+      \xB7 solve</size>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065266
+    m_Localized: "<b>9 \xB7 RECORDING</b>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065267
+    m_Localized: "AIR DUCT \xB7 1.3 m\n<size=70%>crouch to pass</size>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065268
+    m_Localized: "TABLE \xB7 1 m\n<size=70%>crouched, your hat squashes</size>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065269
+    m_Localized: "GRATE \xB7 0.8 m\n<size=70%>not even crouched: the limit</size>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065270
+    m_Localized: LOCKED?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065271
+    m_Localized: OPEN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065272
+    m_Localized: MAIN STAGE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065273
+    m_Localized: BREAKER BOX
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065274
+    m_Localized: <b>EXIT</b>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065275
+    m_Localized: EXIT >>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065276
+    m_Localized: << EXIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065277
+    m_Localized: WALK HERE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065278
+    m_Localized: RUN HERE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065279
+    m_Localized: BATTERY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065280
+    m_Localized: RECORDING MARK
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

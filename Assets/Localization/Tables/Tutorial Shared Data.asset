@@ -1,0 +1,1136 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Tutorial Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: Tutorial
+  m_TableCollectionNameGuidString: fc5f023c5ab319b4093919158b675365
+  m_Entries:
+  - m_Id: 805122048
+    m_Key: KeyLeftClick
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287872
+    m_Key: KeyRightClick
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287873
+    m_Key: KeyMiddleClick
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287874
+    m_Key: KeySpace
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287875
+    m_Key: HudStep
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287876
+    m_Key: TitleMovement
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287877
+    m_Key: TitleCrouch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287878
+    m_Key: TitleFlashlight
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287879
+    m_Key: TitleChat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287880
+    m_Key: TitleItems
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287881
+    m_Key: TitleDoors
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287882
+    m_Key: TitleAudience
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287883
+    m_Key: TitlePuzzle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287884
+    m_Key: TitleRecording
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287885
+    m_Key: TitleDonation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287886
+    m_Key: TitleLights
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287887
+    m_Key: TitleEscape
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287888
+    m_Key: ObjectiveReadChatRight
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287889
+    m_Key: ObjectiveReadChat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287890
+    m_Key: ObjectiveWaitChat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287891
+    m_Key: ObjectiveNextRoom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287892
+    m_Key: IntroDev
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287893
+    m_Key: IntroCamis
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287894
+    m_Key: IntroSono
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287895
+    m_Key: IntroTutu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287896
+    m_Key: IntroTeach
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287897
+    m_Key: IntroAttention
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287898
+    m_Key: IntroTips
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287899
+    m_Key: IntroTask
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287900
+    m_Key: MoveObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287901
+    m_Key: MoveWalk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287902
+    m_Key: MoveToMark
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287903
+    m_Key: MoveHintMiddle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287904
+    m_Key: MoveHintForward
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287905
+    m_Key: MoveDone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287906
+    m_Key: MoveDoorLight
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287907
+    m_Key: MoveDoorRed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287908
+    m_Key: MoveDoorGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287909
+    m_Key: MoveDoorChat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287910
+    m_Key: MoveReadCalmly
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287911
+    m_Key: RunObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287912
+    m_Key: RunHold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287913
+    m_Key: RunToEnd
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287914
+    m_Key: RunHintKeys
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287915
+    m_Key: RunHintTape
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287916
+    m_Key: RunHintWalked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287917
+    m_Key: RunFast
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287918
+    m_Key: RunNoise
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287919
+    m_Key: RunMonsterHears
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287920
+    m_Key: CrouchObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287921
+    m_Key: CrouchHold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287922
+    m_Key: CrouchHintHold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287923
+    m_Key: CrouchSlow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287924
+    m_Key: CrouchQuiet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287925
+    m_Key: CrouchDuctObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287926
+    m_Key: CrouchDuctStanding
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287927
+    m_Key: CrouchDuctUnder
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287928
+    m_Key: CrouchDuctHintHold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287929
+    m_Key: CrouchDuctHintBefore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287930
+    m_Key: CrouchTableObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 830287931
+    m_Key: CrouchTableLower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482176
+    m_Key: CrouchTableOnly
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482177
+    m_Key: CrouchTableHint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482178
+    m_Key: CrouchHat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482179
+    m_Key: CrouchLimit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482180
+    m_Key: CrouchGrate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482181
+    m_Key: FlashlightObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482182
+    m_Key: FlashlightDark
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482183
+    m_Key: FlashlightPress
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482184
+    m_Key: FlashlightHintKey
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482185
+    m_Key: FlashlightHintOn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482186
+    m_Key: FlashlightBar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482187
+    m_Key: FlashlightDrain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482188
+    m_Key: FlashlightTurnOff
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482189
+    m_Key: FlashlightExitObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482190
+    m_Key: FlashlightExit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482191
+    m_Key: FlashlightExitGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482192
+    m_Key: FlashlightExitHintBack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482193
+    m_Key: FlashlightExitHintRight
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482194
+    m_Key: ChatHere
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482195
+    m_Key: ChatReacts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482196
+    m_Key: ChatHideObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482197
+    m_Key: ChatHide
+    m_Metadata:
+      m_Items: []
+  - m_Id: 834482198
+    m_Key: ChatHintKey
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065088
+    m_Key: ChatShowObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065089
+    m_Key: ChatShow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065090
+    m_Key: ChatShowHint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065091
+    m_Key: ChatBack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065092
+    m_Key: ButtonObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065093
+    m_Key: ButtonHidden
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065094
+    m_Key: ButtonOpens
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065095
+    m_Key: ButtonHintBehind
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065096
+    m_Key: ButtonHintLocker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065097
+    m_Key: ButtonHintCorner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065098
+    m_Key: ButtonHintPress
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065099
+    m_Key: ButtonDone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065100
+    m_Key: ButtonSomeoneKnows
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065101
+    m_Key: ItemsObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065102
+    m_Key: ItemsBattery
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065103
+    m_Key: ItemsPick
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065104
+    m_Key: ItemsPickHintAim
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065105
+    m_Key: ItemsPickHintOutline
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065106
+    m_Key: ItemsHoldObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065107
+    m_Key: ItemsInInventory
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065108
+    m_Key: ItemsSlots
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065109
+    m_Key: ItemsHold
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065110
+    m_Key: ItemsHoldHint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065111
+    m_Key: ItemsUseObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065112
+    m_Key: ItemsUse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065113
+    m_Key: ItemsRecharge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065114
+    m_Key: ItemsUseHint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065115
+    m_Key: ItemsFull
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065116
+    m_Key: BlockedObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065117
+    m_Key: BlockedNotAll
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065118
+    m_Key: BlockedAim
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065119
+    m_Key: BlockedHintBeside
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065120
+    m_Key: BlockedHintOnlyAim
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065121
+    m_Key: BlockedRed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065122
+    m_Key: BlockedLabel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065123
+    m_Key: BlockedMission
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065124
+    m_Key: BlockedOwner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065125
+    m_Key: LostObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065126
+    m_Key: LostSeen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065127
+    m_Key: LostHintWall
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065128
+    m_Key: LostHintDoor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065129
+    m_Key: LostName
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065130
+    m_Key: LostDead
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065131
+    m_Key: LostFloppy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065132
+    m_Key: LostAnyone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065133
+    m_Key: DoorsObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065134
+    m_Key: DoorsOpen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065135
+    m_Key: DoorsTryLeft
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065136
+    m_Key: DoorsLeftHint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065137
+    m_Key: DoorsRattle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065138
+    m_Key: DoorsMonsterHolds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065139
+    m_Key: DoorsRightObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065140
+    m_Key: DoorsTryRight
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065141
+    m_Key: DoorsRightHint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065142
+    m_Key: DoorsCloseObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065143
+    m_Key: DoorsGoThrough
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065144
+    m_Key: DoorsCloseBehind
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065145
+    m_Key: DoorsCloseHintTurn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065146
+    m_Key: DoorsCloseHint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065147
+    m_Key: DoorsClosedHelps
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065148
+    m_Key: DoorsMonsterForces
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065149
+    m_Key: AudienceObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065150
+    m_Key: AudienceEyes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065151
+    m_Key: AudienceWants
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065152
+    m_Key: AudienceLook
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065153
+    m_Key: AudienceHintClose
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065154
+    m_Key: AudienceHintCenter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065155
+    m_Key: AudienceRed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065156
+    m_Key: AudienceCounted
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065157
+    m_Key: AudienceMoreObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065158
+    m_Key: AudienceMore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065159
+    m_Key: AudienceMoreHint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065160
+    m_Key: AudienceExit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065161
+    m_Key: PuzzleObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065162
+    m_Key: PuzzleArrived
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065163
+    m_Key: PuzzlePanel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065164
+    m_Key: PuzzleTitleSays
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065165
+    m_Key: PuzzleHintSays
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065166
+    m_Key: PuzzlePanelObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065167
+    m_Key: PuzzlePanelHide
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065168
+    m_Key: PuzzlePanelHintKey
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065169
+    m_Key: PuzzlePanelShow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065170
+    m_Key: PuzzlePanelShowHint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065171
+    m_Key: PuzzleMission
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065172
+    m_Key: PuzzleCrooked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065173
+    m_Key: PuzzleWall
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065174
+    m_Key: PuzzleTurn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065175
+    m_Key: PuzzleTurnStep
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065176
+    m_Key: PuzzleHintStart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065177
+    m_Key: PuzzleHintFollow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065178
+    m_Key: PuzzleHintCount
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065179
+    m_Key: PuzzleHintLoose
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065180
+    m_Key: PuzzleDone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065181
+    m_Key: PuzzleGone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065182
+    m_Key: PuzzlePipesObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065183
+    m_Key: RecordObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065184
+    m_Key: RecordArrived
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065185
+    m_Key: RecordMonster
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065186
+    m_Key: RecordNextRoom
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065187
+    m_Key: RecordStageObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065188
+    m_Key: RecordFrozen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065189
+    m_Key: RecordOnlyHere
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065190
+    m_Key: RecordMark
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065191
+    m_Key: RecordX
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065192
+    m_Key: RecordFromThere
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065193
+    m_Key: RecordHintCenter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065194
+    m_Key: RecordHintDistance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065195
+    m_Key: RecordHintBoth
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065196
+    m_Key: RecordDone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065197
+    m_Key: RecordComplete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065198
+    m_Key: RecordExit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065199
+    m_Key: DonationObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065200
+    m_Key: DonationArrived
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065201
+    m_Key: DonationMissing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065202
+    m_Key: DonationCard
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065203
+    m_Key: DonationDoObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065204
+    m_Key: DonationAsks
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065205
+    m_Key: DonationRecord
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065206
+    m_Key: DonationBar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065207
+    m_Key: DonationHintCamera
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065208
+    m_Key: DonationHintBar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065209
+    m_Key: DonationDone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065210
+    m_Key: DonationLater
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065211
+    m_Key: DonationShout
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065212
+    m_Key: DonationMic
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065213
+    m_Key: DonationMessage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065214
+    m_Key: LightsObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065215
+    m_Key: LightsOut
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065216
+    m_Key: LightsMonster
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065217
+    m_Key: LightsFlashlight
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065218
+    m_Key: LightsFind
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065219
+    m_Key: LightsBox
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065220
+    m_Key: LightsHintWall
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065221
+    m_Key: LightsHintUse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065222
+    m_Key: LightsBack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065223
+    m_Key: LightsMoves
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065224
+    m_Key: EscapeLast
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065225
+    m_Key: EscapeLoose
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065226
+    m_Key: EscapeSight
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065227
+    m_Key: EscapeNoise
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065228
+    m_Key: EscapeDoor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065229
+    m_Key: EscapeWakes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065230
+    m_Key: EscapeRun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065231
+    m_Key: EscapeDoorObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065232
+    m_Key: EscapeHintGreen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065233
+    m_Key: EscapeRunObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065234
+    m_Key: EscapeHintHallway
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065235
+    m_Key: EscapeHintSigns
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065236
+    m_Key: EndObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065237
+    m_Key: EndSurvived
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065238
+    m_Key: EndComplete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065239
+    m_Key: EndPause
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065240
+    m_Key: EndByeStream
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065241
+    m_Key: EndByeLuck
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065242
+    m_Key: EndByeBye
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065243
+    m_Key: EndBody
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065244
+    m_Key: EndMenu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065245
+    m_Key: EndAgain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065246
+    m_Key: GateClosed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065247
+    m_Key: GateWaitChat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065248
+    m_Key: HitSafe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065249
+    m_Key: HitCareful
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065250
+    m_Key: HitRun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065251
+    m_Key: HitHurts
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065252
+    m_Key: HitAgain
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065253
+    m_Key: HitCloseDoors
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065254
+    m_Key: LabelPress
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065255
+    m_Key: LabelTurn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065256
+    m_Key: LabelRestore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065257
+    m_Key: SceneMissing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065258
+    m_Key: SignMovement
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065259
+    m_Key: SignCrouch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065260
+    m_Key: SignFlashlight
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065261
+    m_Key: SignChat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065262
+    m_Key: SignItems
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065263
+    m_Key: SignDoors
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065264
+    m_Key: SignAudience
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065265
+    m_Key: SignPuzzle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065266
+    m_Key: SignRecording
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065267
+    m_Key: SignDuct
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065268
+    m_Key: SignTable
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065269
+    m_Key: SignGrate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065270
+    m_Key: SignLocked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065271
+    m_Key: SignOpen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065272
+    m_Key: SignStage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065273
+    m_Key: SignBreaker
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065274
+    m_Key: SignExit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065275
+    m_Key: SignExitRight
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065276
+    m_Key: SignExitLeft
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065277
+    m_Key: FloorWalk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065278
+    m_Key: FloorRun
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065279
+    m_Key: FloorBattery
+    m_Metadata:
+      m_Items: []
+  - m_Id: 847065280
+    m_Key: FloorRecord
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 5326063458524856410
+  references:
+    version: 2
+    RefIds:
+    - rid: 5326063458524856410
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1798080719546

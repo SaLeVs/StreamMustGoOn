@@ -24,7 +24,7 @@ namespace Tutorial
 
             if (!Application.CanStreamedLevelBeLoaded(SceneName))
             {
-                Components.ScreenToast.Show("A cena do tutorial não está no Build Settings.", Components.ToastKind.Warning);
+                Components.ScreenToast.Show(TutorialText.Get("SceneMissing"), Components.ToastKind.Warning);
                 return;
             }
 

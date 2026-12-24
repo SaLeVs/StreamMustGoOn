@@ -379,12 +379,6 @@
             "sceneName": "Lose"
         },
         {
-            "colors": [],
-            "styles": [],
-            "showComponents": [],
-            "sceneName": "Game0_Tutorial"
-        },
-        {
             "colors": [
                 {
                     "objID": "Lobby_MANAGERS_0",
@@ -447,38 +441,6 @@
             "sceneName": "Bootstrap"
         },
         {
-            "colors": [
-                {
-                    "objID": "Game_MANAGERS_0",
-                    "colorValue": "CC9933FF"
-                },
-                {
-                    "objID": "Game_ENVIRONMENT_17",
-                    "colorValue": "40BF40FF"
-                },
-                {
-                    "objID": "Game_CANVASES_28",
-                    "colorValue": "BF4040FF"
-                }
-            ],
-            "styles": [
-                {
-                    "objID": "Game_MANAGERS_0",
-                    "styleType": 1
-                },
-                {
-                    "objID": "Game_ENVIRONMENT_17",
-                    "styleType": 1
-                },
-                {
-                    "objID": "Game_CANVASES_28",
-                    "styleType": 1
-                }
-            ],
-            "showComponents": [],
-            "sceneName": "Game"
-        },
-        {
             "colors": [],
             "styles": [],
             "showComponents": [],
@@ -521,6 +483,44 @@
             ],
             "showComponents": [],
             "sceneName": "MainMenu"
+        },
+        {
+            "colors": [
+                {
+                    "objID": "Game_MANAGERS_0",
+                    "colorValue": "CC9933FF"
+                },
+                {
+                    "objID": "Game_ENVIRONMENT_17",
+                    "colorValue": "40BF40FF"
+                },
+                {
+                    "objID": "Game_CANVASES_28",
+                    "colorValue": "BF4040FF"
+                }
+            ],
+            "styles": [
+                {
+                    "objID": "Game_MANAGERS_0",
+                    "styleType": 1
+                },
+                {
+                    "objID": "Game_ENVIRONMENT_17",
+                    "styleType": 1
+                },
+                {
+                    "objID": "Game_CANVASES_28",
+                    "styleType": 1
+                }
+            ],
+            "showComponents": [],
+            "sceneName": "Game"
+        },
+        {
+            "colors": [],
+            "styles": [],
+            "showComponents": [],
+            "sceneName": "Game0_Tutorial"
         }
     ]
 }

@@ -158,6 +158,7 @@ namespace Tutorial.Building
 
             // Textos de parede com a placa do teatro (a do ACHADOS E PERDIDOS do jogo).
             TutorialPlaques.ConvertScene(scene);
+            TutorialSceneTexts.LocalizeScene(scene);
 
             SaveMeshes();
             BuildNavMesh();

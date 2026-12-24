@@ -155,6 +155,8 @@ namespace Tutorial
         private bool _ready;
         private int _step;
         private string _stepTitle;
+        private string _objective;
+        private object[] _objectiveArguments;
         private int _batteryItemId = -1;
         private bool _holdAudience = true;
         private bool _finished;
@@ -188,15 +190,21 @@ namespace Tutorial
         private readonly struct Line
         {
             public readonly string Who;
-            public readonly string Text;
             public readonly Func<bool> Skip;
 
-            public Line(string who, string text, Func<bool> skip)
+            private readonly string _key;
+            private readonly object[] _arguments;
+
+            public Line(string who, string key, Func<bool> skip, params object[] arguments)
             {
                 Who = who;
-                Text = text;
                 Skip = skip;
+                _key = key;
+                _arguments = arguments;
             }
+
+            /// <summary>Lido só na hora de falar: a fila acompanha uma troca de idioma.</summary>
+            public string Text => TutorialText.Get(_key, _arguments);
         }
 
         private static readonly string[] Teachers = { Dev, Camis, Sono, Tutu };
@@ -216,12 +224,14 @@ namespace Tutorial
         {
             Door.OnDoorBlocked += Door_OnBlocked;
             Health.OnAnyHealthChanged += Health_OnAnyHealthChanged;
+            MenuText.LanguageChanged += MenuText_OnLanguageChanged;
         }
 
         private void OnDisable()
         {
             Door.OnDoorBlocked -= Door_OnBlocked;
             Health.OnAnyHealthChanged -= Health_OnAnyHealthChanged;
+            MenuText.LanguageChanged -= MenuText_OnLanguageChanged;
 
             if (_state != null) _state.OnRunEvent -= PlayerState_OnRunEvent;
 
@@ -319,6 +329,7 @@ namespace Tutorial
             while (monsterRemote != null && !monsterRemote.IsReady) yield return null;
 
             PrepareBattery();
+            RefreshMarkerLabels();
 
             TutorialDoorGate.LockAll();
             if (lockedDoor != null) lockedDoor.CloseAndLock(1000000f);
@@ -368,18 +379,18 @@ namespace Tutorial
         /// <summary>Os quatro se apresentam e pedem atenção ao chat. Só aqui falam todos de uma vez.</summary>
         private IEnumerator Intro()
         {
-            Step(1, "Movimento", "Leia o chat, à direita da tela");
+            Step(1, "TitleMovement", "ObjectiveReadChatRight");
 
-            SayAs(Dev, "Oi! Aqui é S4lev.");
-            SayAs(Camis, "oii, aqui é camisolinha!");
-            SayAs(Sono, "aqui é aaaquerodormir, oi");
-            SayAs(Tutu, "e aqui é tutujooj, salve!");
+            SayAs(Dev, "IntroDev");
+            SayAs(Camis, "IntroCamis");
+            SayAs(Sono, "IntroSono");
+            SayAs(Tutu, "IntroTutu");
 
             NewTopic();
-            Say("Vamos te ensinar a jogar.");
-            Say("Presta atenção aqui no chat!");
-            Say("As dicas chegam por aqui.");
-            Say("Em cima da tela tem a tarefa.");
+            Say("IntroTeach");
+            Say("IntroAttention");
+            Say("IntroTips");
+            Say("IntroTask");
 
             yield return WaitSpeech();
         }
@@ -389,44 +400,44 @@ namespace Tutorial
             Func<bool> walked = () => TutorialZone.WasEntered(ZoneWalkMark);
             Func<bool> ran = () => TutorialZone.WasEntered(ZoneRunEnd) && _runSeconds >= 1.2f;
 
-            Step(1, "Movimento", $"Ande até a marca amarela no chão com {Key(TutorialKeys.Move)}");
+            Step(1, "TitleMovement", "MoveObjective");
 
             NewTopic();
-            Teach(walked, $"Ande com {Key(TutorialKeys.Move)}.");
-            Teach(walked, "Vá até a marca amarela.");
+            Teach(walked, "MoveWalk");
+            Teach(walked, "MoveToMark");
 
             yield return WaitFor(walked, 14f,
-                "A marca está no meio da sala.",
-                "É só andar pra frente.");
+                "MoveHintMiddle",
+                "MoveHintForward");
 
             TutorialFloorHint.Hide(ZoneWalkMark);
 
-            Say("Boa, andou certinho!");
-            Say("Viu a luz em cima da porta?");
-            Say("Vermelha: ainda não passa.");
-            Say("Verde: a porta abre sozinha.");
-            Say("Ela abre quando o chat acabar.");
-            Say("Então leia tudo com calma!");
+            Say("MoveDone");
+            Say("MoveDoorLight");
+            Say("MoveDoorRed");
+            Say("MoveDoorGreen");
+            Say("MoveDoorChat");
+            Say("MoveReadCalmly");
 
             yield return OpenNext(GateRun);
             yield return EnterRoom(ZoneRunStart);
 
-            SetObjective($"Segure {Key(TutorialKeys.Run)} e corra até o fim do corredor");
+            SetObjective("RunObjective");
 
             NewTopic();
-            Teach(ran, $"Segure {Key(TutorialKeys.Run)} pra correr.");
-            Teach(ran, "Corra até o fim do corredor.");
+            Teach(ran, "RunHold");
+            Teach(ran, "RunToEnd");
 
             yield return WaitFor(ran, 18f,
-                $"Segure {Key(TutorialKeys.Run)} e {Key("W")} juntos.",
-                "Corra até a faixa amarela.",
-                "Andou? Agora corre um pouco.");
+                "RunHintKeys",
+                "RunHintTape",
+                "RunHintWalked");
 
             TutorialFloorHint.Hide(ZoneRunEnd);
 
-            Say("Correr é rápido.");
-            Say("Mas faz barulho.");
-            Say("Na partida, o monstro ouve!");
+            Say("RunFast");
+            Say("RunNoise");
+            Say("RunMonsterHears");
 
             TutorialFloorHint.Hide(SignMovement);
             yield return OpenNext(GateCrouch);
@@ -440,35 +451,35 @@ namespace Tutorial
 
             yield return EnterRoom(ZoneCrouchRoom);
 
-            Step(2, "Agachar", $"Segure {Key(TutorialKeys.Crouch)} para agachar");
+            Step(2, "TitleCrouch", "CrouchObjective");
 
             NewTopic();
-            Teach(crouched, $"Segure {Key(TutorialKeys.Crouch)} pra agachar.");
+            Teach(crouched, "CrouchHold");
 
             yield return WaitFor(crouched, 12f,
-                "Segure, não é só apertar.");
+                "CrouchHintHold");
 
-            Say("Agachado você anda devagar.");
-            Say("Mas faz menos barulho.");
+            Say("CrouchSlow");
+            Say("CrouchQuiet");
 
-            SetObjective($"Agache ({Key(TutorialKeys.Crouch)}) e passe por baixo do duto de ar");
-            Teach(underDuct, "Em pé não dá pra passar.");
-            Teach(underDuct, "Passe por baixo do duto.");
+            SetObjective("CrouchDuctObjective");
+            Teach(underDuct, "CrouchDuctStanding");
+            Teach(underDuct, "CrouchDuctUnder");
 
             yield return WaitFor(underDuct, 15f,
-                $"Segure {Key(TutorialKeys.Crouch)} até passar.",
-                "Agache antes de chegar nele.");
+                "CrouchDuctHintHold",
+                "CrouchDuctHintBefore");
 
-            SetObjective($"Agora passe por baixo da mesa (segure {Key(TutorialKeys.Crouch)})");
-            Teach(underTable, "Agora a mesa, mais baixa.");
-            Teach(underTable, "Só passa agachado.");
+            SetObjective("CrouchTableObjective");
+            Teach(underTable, "CrouchTableLower");
+            Teach(underTable, "CrouchTableOnly");
 
             yield return WaitFor(underTable, 15f,
-                "Entre agachado por baixo dela.");
+                "CrouchTableHint");
 
-            Say("Seu chapéu até amassou, kkk");
-            Say("Esse é o limite: 1 metro.");
-            Say("A grade de 0,8 m não dá.");
+            Say("CrouchHat");
+            Say("CrouchLimit");
+            Say("CrouchGrate");
 
             TutorialFloorHint.Hide(SignCrouch);
             yield return OpenNext(GateDark);
@@ -481,26 +492,26 @@ namespace Tutorial
 
             yield return EnterRoom(ZoneDarkRoom);
 
-            Step(3, "Lanterna", $"Aperte {Key(TutorialKeys.Flashlight)} para ligar a lanterna");
+            Step(3, "TitleFlashlight", "FlashlightObjective");
             SetBattery(darkRoomBattery);
 
             NewTopic();
-            Say("Que escuro, hein?");
-            Teach(lit, $"Aperte {Key(TutorialKeys.Flashlight)} pra lanterna.");
+            Say("FlashlightDark");
+            Teach(lit, "FlashlightPress");
 
             yield return WaitFor(lit, 10f,
-                $"A tecla é {Key(TutorialKeys.Flashlight)}.",
-                "Liga a lanterna!");
+                "FlashlightHintKey",
+                "FlashlightHintOn");
 
-            Say("Viu a barra da bateria?");
-            Say("A lanterna gasta ligada.");
-            Say("Desligue quando não precisar.");
+            Say("FlashlightBar");
+            Say("FlashlightDrain");
+            Say("FlashlightTurnOff");
 
             yield return OpenNext(GateChat);
 
-            SetObjective("Ache a saída da sala escura");
-            Teach(out_, "Agora ache a saída.");
-            Teach(out_, "Procure a luz verde.");
+            SetObjective("FlashlightExitObjective");
+            Teach(out_, "FlashlightExit");
+            Teach(out_, "FlashlightExitGreen");
 
             yield return WaitFor(() =>
                 {
@@ -508,8 +519,8 @@ namespace Tutorial
                     if (GetBattery() < 8f) SetBattery(20f);
                     return out_();
                 }, 25f,
-                "A saída é na parede do fundo.",
-                "Fica à direita, no fundo.");
+                "FlashlightExitHintBack",
+                "FlashlightExitHintRight");
 
             TutorialFloorHint.Hide(SignFlashlight);
         }
@@ -521,43 +532,43 @@ namespace Tutorial
             Func<bool> pressed = () => hiddenButton == null || hiddenButton.IsPressed;
 
             // A zona da entrada desta sala é a saída da sala escura (a lição anterior já esperou por ela).
-            Step(4, "Chat", "Leia o chat");
+            Step(4, "TitleChat", "ObjectiveReadChat");
 
             NewTopic();
-            Say("Aqui é o chat da live.");
-            Say("A galera reage ao que rola.");
+            Say("ChatHere");
+            Say("ChatReacts");
 
             if (_chatPanel != null)
             {
-                SetObjective($"Aperte {Key(TutorialKeys.Chat)} para esconder o chat");
-                Teach(hidden, $"Aperte {Key(TutorialKeys.Chat)} pra esconder.");
+                SetObjective("ChatHideObjective");
+                Teach(hidden, "ChatHide");
 
-                yield return WaitFor(hidden, 10f, $"A tecla é {Key(TutorialKeys.Chat)}.");
+                yield return WaitFor(hidden, 10f, "ChatHintKey");
 
-                SetObjective($"Aperte {Key(TutorialKeys.Chat)} de novo para trazer o chat de volta");
+                SetObjective("ChatShowObjective");
 
                 // Com o chat fechado a linha fica esperando no painel.
-                Teach(shown, $"Aperte {Key(TutorialKeys.Chat)} de novo pra voltar.");
+                Teach(shown, "ChatShow");
 
-                yield return WaitFor(shown, 8f, "Sem chat você perde dicas.");
+                yield return WaitFor(shown, 8f, "ChatShowHint");
 
-                Say("Isso, o chat voltou!");
+                Say("ChatBack");
             }
 
-            SetObjective("Ache o botão escondido que abre a próxima porta (o chat ajuda)");
+            SetObjective("ButtonObjective");
 
             NewTopic();
-            Teach(pressed, "Tem um botão escondido aqui.");
-            Teach(pressed, "Ele abre a próxima porta.");
+            Teach(pressed, "ButtonHidden");
+            Teach(pressed, "ButtonOpens");
 
             yield return WaitFor(pressed, 10f, 9f,
-                "Procure atrás das coisas.",
-                "Olhe atrás do armário!",
-                "No canto, atrás do armário.",
-                $"No botão: {Key(TutorialKeys.Interact)}.");
+                "ButtonHintBehind",
+                "ButtonHintLocker",
+                "ButtonHintCorner",
+                "ButtonHintPress");
 
-            Say("Viu? Se empacar, olhe o chat.");
-            Say("Alguém sempre sabe.");
+            Say("ButtonDone");
+            Say("ButtonSomeoneKnows");
 
             TutorialFloorHint.Hide(SignChat);
             yield return OpenNext(GateItems);
@@ -572,48 +583,48 @@ namespace Tutorial
 
             yield return EnterRoom(ZoneItemsRoom);
 
-            Step(5, "Itens e bateria", $"Mire na pilha em cima da mesa e use {Key(TutorialKeys.Interact)} para pegar");
+            Step(5, "TitleItems", "ItemsObjective");
 
             NewTopic();
-            Teach(picked, "Tem uma pilha na mesa.");
-            Teach(picked, $"Na pilha: {Key(TutorialKeys.Interact)}.");
+            Teach(picked, "ItemsBattery");
+            Teach(picked, "ItemsPick");
 
             yield return WaitFor(picked, 14f,
-                "Chegue perto e mire na pilha.",
-                "Ela fica com contorno.");
+                "ItemsPickHintAim",
+                "ItemsPickHintOutline");
 
             TutorialFloorHint.Hide(FloorHintBattery);
 
-            SetObjective($"Aperte {Key(BatterySlotKey())} para segurar a pilha");
-            Teach(held, "Ela foi pro inventário.");
-            Teach(held, "São 4 espaços, teclas 1 a 4.");
-            Teach(held, $"Aperte {Key(BatterySlotKey())} pra segurar.");
+            SetObjective("ItemsHoldObjective", TutorialKeys.Highlight(BatterySlotKey()));
+            Teach(held, "ItemsInInventory");
+            Teach(held, "ItemsSlots");
+            Teach(held, "ItemsHold", TutorialKeys.Highlight(BatterySlotKey()));
 
-            yield return WaitFor(held, 10f, "Aperte o número do espaço.");
+            yield return WaitFor(held, 10f, "ItemsHoldHint");
 
-            SetObjective($"Use {Key(TutorialKeys.Use)} para colocar a pilha na lanterna");
-            Teach(used, $"Use com {Key(TutorialKeys.Use)}.");
-            Teach(used, "Isso recarrega a lanterna.");
+            SetObjective("ItemsUseObjective");
+            Teach(used, "ItemsUse");
+            Teach(used, "ItemsRecharge");
 
             // A pilha sai do inventário quando é usada.
-            yield return WaitFor(used, 10f, "Segure a pilha e use.");
+            yield return WaitFor(used, 10f, "ItemsUseHint");
 
-            Say("A bateria encheu!");
+            Say("ItemsFull");
 
-            SetObjective("Mire na caixa em cima do case de metal");
+            SetObjective("BlockedObjective");
 
             NewTopic();
-            Teach(hovered, "Nem tudo dá pra pegar.");
-            Teach(hovered, "Mire na caixa em cima do case.");
+            Teach(hovered, "BlockedNotAll");
+            Teach(hovered, "BlockedAim");
 
             yield return WaitFor(hovered, 12f,
-                "A caixa ao lado da mesa.",
-                "Só mire nela, sem pegar.");
+                "BlockedHintBeside",
+                "BlockedHintOnlyAim");
 
-            Say("Viu? Contorno vermelho.");
-            Say("E escrito INDISPONÍVEL.");
-            Say("É missão de outro jogador.");
-            Say("Só o dono pode pegar.");
+            Say("BlockedRed");
+            Say("BlockedLabel");
+            Say("BlockedMission");
+            Say("BlockedOwner");
 
             yield return LessonLostAndFound();
 
@@ -629,19 +640,19 @@ namespace Tutorial
         {
             Func<bool> looked = IsLookingAtLostAndFound;
 
-            SetObjective("Olhe a estante do ACHADOS E PERDIDOS, na parede da esquerda");
+            SetObjective("LostObjective");
 
             NewTopic();
-            Teach(looked, "Viu a estante com a placa?");
+            Teach(looked, "LostSeen");
 
             yield return WaitFor(looked, 10f,
-                "Na parede da esquerda.",
-                "Perto da porta de entrada.");
+                "LostHintWall",
+                "LostHintDoor");
 
-            Say("É o ACHADOS E PERDIDOS.");
-            Say("Quem morre deixa os itens lá.");
-            Say("Disquete também vai pra lá.");
-            Say("Qualquer um pode ir buscar.");
+            Say("LostName");
+            Say("LostDead");
+            Say("LostFloppy");
+            Say("LostAnyone");
         }
 
         /// <summary>A placa está no meio da tela, a menos de 9 m (sem placa na cena, passa direto).</summary>
@@ -665,32 +676,32 @@ namespace Tutorial
 
             yield return EnterRoom(ZoneDoorsRoom);
 
-            Step(6, "Portas", $"Tente abrir a porta da esquerda ({Key(TutorialKeys.Interact)})");
+            Step(6, "TitleDoors", "DoorsObjective");
 
             NewTopic();
-            Teach(rattled, $"Abra com {Key(TutorialKeys.Interact)}.");
-            Teach(rattled, "Tente a porta da esquerda.");
+            Teach(rattled, "DoorsOpen");
+            Teach(rattled, "DoorsTryLeft");
 
-            yield return WaitFor(rattled, 15f, "A da esquerda. Mire e use.");
+            yield return WaitFor(rattled, 15f, "DoorsLeftHint");
 
-            Say("Ela chacoalha e não abre.");
-            Say("O monstro está segurando.");
+            Say("DoorsRattle");
+            Say("DoorsMonsterHolds");
 
-            SetObjective($"Abra a porta da direita ({Key(TutorialKeys.Interact)})");
-            Teach(opened, "Tente a porta da direita.");
+            SetObjective("DoorsRightObjective");
+            Teach(opened, "DoorsTryRight");
 
-            yield return WaitFor(opened, 12f, $"Direita: {Key(TutorialKeys.Interact)}.");
+            yield return WaitFor(opened, 12f, "DoorsRightHint");
 
-            SetObjective($"Passe e feche a porta atrás de você ({Key(TutorialKeys.Interact)})");
-            Teach(closedBehind, "Agora passe por ela.");
-            Teach(closedBehind, "E feche atrás de você.");
+            SetObjective("DoorsCloseObjective");
+            Teach(closedBehind, "DoorsGoThrough");
+            Teach(closedBehind, "DoorsCloseBehind");
 
             yield return WaitFor(closedBehind, 14f,
-                "Vire pra porta e use de novo.",
-                "Fecha a porta!");
+                "DoorsCloseHintTurn",
+                "DoorsCloseHint");
 
-            Say("Porta fechada ajuda.");
-            Say("O monstro tem que forçar.");
+            Say("DoorsClosedHelps");
+            Say("DoorsMonsterForces");
 
             yield return WaitSpeech();
             TutorialFloorHint.Hide(SignDoors);
@@ -732,26 +743,26 @@ namespace Tutorial
             // A sala da audiência é a de trás da porta da direita: a lição de portas já terminou nela.
             _holdAudience = false;
 
-            Step(7, "Audiência", "Grave um objeto com o olho: deixe ele na câmera até registrar");
+            Step(7, "TitleAudience", "AudienceObjective");
 
             NewTopic();
-            Teach(one, "Viu os OLHOS nos objetos?");
-            Teach(one, "É o que a plateia quer ver.");
-            Teach(one, "Olhe pra um por 3 segundos.");
+            Teach(one, "AudienceEyes");
+            Teach(one, "AudienceWants");
+            Teach(one, "AudienceLook");
 
             yield return WaitFor(one, 18f,
-                "Chegue a uns 5 metros dele.",
-                "Deixe no meio da tela.");
+                "AudienceHintClose",
+                "AudienceHintCenter");
 
-            Say("O olho ficou VERMELHO!");
-            Say("A audiência dele entrou.");
+            Say("AudienceRed");
+            Say("AudienceCounted");
 
-            SetObjective("Grave mais um objeto diferente");
-            Teach(two, "Grave mais um, outro objeto.");
+            SetObjective("AudienceMoreObjective");
+            Teach(two, "AudienceMore");
 
-            yield return WaitFor(two, 18f, "A espada ou a máscara.");
+            yield return WaitFor(two, 18f, "AudienceMoreHint");
 
-            Say("A saída pede 75% de audiência.");
+            Say("AudienceExit");
 
             TutorialFloorHint.Hide(SignAudience);
             yield return OpenNext(GatePuzzle);
@@ -765,50 +776,50 @@ namespace Tutorial
 
             yield return EnterRoom(ZonePuzzleRoom);
 
-            Step(8, "Missão e puzzle", "Leia a missão no painel");
+            Step(8, "TitlePuzzle", "PuzzleObjective");
 
             StartPuzzle();
 
             NewTopic();
-            Say("Chegou uma missão!");
-            Say("Ela fica no painel, no canto.");
-            Say("O TÍTULO diz o que é.");
-            Say("A DICA diz como resolver.");
+            Say("PuzzleArrived");
+            Say("PuzzlePanel");
+            Say("PuzzleTitleSays");
+            Say("PuzzleHintSays");
 
             if (_missionPanel != null)
             {
-                SetObjective($"Aperte {Key(TutorialKeys.Missions)} para esconder e mostrar o painel de missões");
-                Teach(panelHidden, $"O painel esconde com {Key(TutorialKeys.Missions)}.");
+                SetObjective("PuzzlePanelObjective");
+                Teach(panelHidden, "PuzzlePanelHide");
 
-                yield return WaitFor(panelHidden, 10f, $"A tecla é {Key(TutorialKeys.Missions)}.");
+                yield return WaitFor(panelHidden, 10f, "PuzzlePanelHintKey");
 
-                Teach(panelShown, $"Aperte {Key(TutorialKeys.Missions)} de novo.");
+                Teach(panelShown, "PuzzlePanelShow");
 
-                yield return WaitFor(panelShown, 8f, "Sem ele você não vê a missão.");
+                yield return WaitFor(panelShown, 8f, "PuzzlePanelShowHint");
             }
 
             string title = puzzleSelector != null && puzzleSelector.Mission != null ? puzzleSelector.Mission.missionName : "Exaustor";
 
             UpdatePuzzleObjective();
 
-            Teach(solved, $"A missão é \"{title}\".");
-            Teach(solved, "A dica fala em canos tortos.");
-            Teach(solved, "É a parede da direita.");
-            Teach(solved, $"No cano: {Key(TutorialKeys.Interact)}.");
-            Teach(solved, "Cada vez, ele gira um pouco.");
+            Teach(solved, "PuzzleMission", title);
+            Teach(solved, "PuzzleCrooked");
+            Teach(solved, "PuzzleWall");
+            Teach(solved, "PuzzleTurn");
+            Teach(solved, "PuzzleTurnStep");
 
             yield return WaitFor(() =>
                 {
                     UpdatePuzzleObjective();
                     return solved();
                 }, 25f, 25f,
-                "Comece numa ponta do cano.",
-                "Siga pedaço por pedaço.",
-                "A faixa conta os canos certos.",
-                "Veja os canos soltos na mesa.");
+                "PuzzleHintStart",
+                "PuzzleHintFollow",
+                "PuzzleHintCount",
+                "PuzzleHintLoose");
 
-            Say("Missão completa!");
-            Say("Ela some do painel.");
+            Say("PuzzleDone");
+            Say("PuzzleGone");
 
             TutorialFloorHint.Hide(SignPuzzle);
         }
@@ -817,7 +828,7 @@ namespace Tutorial
         {
             Func<bool> recorded = () => _mainMissionCompleted;
 
-            Step(9, "Missão de gravação", "Leia a missão principal no painel");
+            Step(9, "TitleRecording", "RecordObjective");
 
             // A missão principal nasce do MissionManager quando as missões pessoais acabam. Em geral
             // chega no mesmo quadro; o prazo é só para o caso de algo no jogo mudar.
@@ -836,32 +847,32 @@ namespace Tutorial
             }
 
             NewTopic();
-            Teach(recorded, "Chegou a MISSÃO PRINCIPAL!");
-            Teach(recorded, "Grave o monstro no palco.");
-            Teach(recorded, "O palco é na próxima sala.");
+            Teach(recorded, "RecordArrived");
+            Teach(recorded, "RecordMonster");
+            Teach(recorded, "RecordNextRoom");
 
             yield return OpenNext(GateStage);
             yield return EnterRoom(ZoneStageRoom);
 
-            SetObjective("Pare na marca do chão e grave o monstro no palco (monstro no meio da tela)");
+            SetObjective("RecordStageObjective");
 
-            Say("Calma, ele está congelado.");
-            Say("Só aqui no tutorial, kkk");
-            Teach(recorded, "A dica fala em marca no chão.");
-            Teach(recorded, "Tem um X amarelo ali.");
-            Teach(recorded, "Grave o monstro dali!");
+            Say("RecordFrozen");
+            Say("RecordOnlyHere");
+            Teach(recorded, "RecordMark");
+            Teach(recorded, "RecordX");
+            Teach(recorded, "RecordFromThere");
 
             yield return WaitFor(recorded, 25f,
-                "Monstro no meio da tela.",
-                "Fique a menos de 10 metros.",
-                "Palco e monstro na tela.");
+                "RecordHintCenter",
+                "RecordHintDistance",
+                "RecordHintBoth");
 
             StopMainMissionRecorder();
             TutorialFloorHint.Hide(FloorHintRecordMark);
 
-            Say("GRAVADO!");
-            Say("Missão principal completa.");
-            Say("Ela + audiência abrem a saída.");
+            Say("RecordDone");
+            Say("RecordComplete");
+            Say("RecordExit");
 
             yield return WaitSpeech();
             TutorialFloorHint.Hide(SignRecording);
@@ -869,36 +880,36 @@ namespace Tutorial
 
         private IEnumerator LessonDonation()
         {
-            Step(10, "Doação", "Leia o pedido da doação");
+            Step(10, "TitleDonation", "DonationObjective");
 
             bool spawned = SpawnTutorialDonation();
 
             NewTopic();
-            Say("OPA, uma DOAÇÃO!");
+            Say("DonationArrived");
 
             if (!spawned)
             {
-                Say("A doação não chegou, seguimos.");
+                Say("DonationMissing");
                 yield return WaitSpeech();
                 yield break;
             }
 
-            Say("O cartão mostra o pedido.");
+            Say("DonationCard");
 
-            SetObjective($"Cumpra a doação: grave o monstro por 5 segundos ({Key(TutorialKeys.Donate)} mostra os pedidos)");
+            SetObjective("DonationDoObjective");
 
-            Teach(IsDonationComplete, "Ele pede pra gravar o monstro.");
-            Teach(IsDonationComplete, "Grave ele por 5 segundos.");
-            Teach(IsDonationComplete, "A barrinha do cartão enche.");
+            Teach(IsDonationComplete, "DonationAsks");
+            Teach(IsDonationComplete, "DonationRecord");
+            Teach(IsDonationComplete, "DonationBar");
 
             yield return WaitFor(IsDonationComplete, 20f,
-                "Deixe o monstro na câmera.",
-                "Até a barrinha encher.");
+                "DonationHintCamera",
+                "DonationHintBar");
 
-            Say("Doação completa!");
-            Say($"Depois, {Key(TutorialKeys.Donate)} mostra os pedidos.");
-            Say("Tem doação que pede GRITO.");
-            Say("Aí é no seu microfone, kkk");
+            Say("DonationDone");
+            Say("DonationLater");
+            Say("DonationShout");
+            Say("DonationMic");
 
             yield return WaitSpeech();
         }
@@ -907,23 +918,23 @@ namespace Tutorial
         {
             Func<bool> fixedLights = () => !IsLightsOut();
 
-            Step(11, "Luzes", "A luz caiu! Ache o quadro de luz e use-o para religar");
+            Step(11, "TitleLights", "LightsObjective");
 
             SetLightsOut(true);
 
             NewTopic();
-            Say("Opa, a luz caiu!");
-            Teach(fixedLights, "O monstro apaga as luzes.");
-            Teach(fixedLights, $"Ligue a lanterna, {Key(TutorialKeys.Flashlight)}.");
-            Teach(fixedLights, "Ache o QUADRO DE LUZ.");
-            Teach(fixedLights, "É uma caixa cinza na parede.");
+            Say("LightsOut");
+            Teach(fixedLights, "LightsMonster");
+            Teach(fixedLights, "LightsFlashlight");
+            Teach(fixedLights, "LightsFind");
+            Teach(fixedLights, "LightsBox");
 
             yield return WaitFor(fixedLights, 18f,
-                "Fica na parede da esquerda.",
-                $"No quadro: {Key(TutorialKeys.Interact)}.");
+                "LightsHintWall",
+                "LightsHintUse");
 
-            Say("Luz de volta!");
-            Say("Na partida ele muda de lugar.");
+            Say("LightsBack");
+            Say("LightsMoves");
 
             yield return WaitSpeech();
             TutorialFloorHint.Hide(SignLights);
@@ -934,31 +945,31 @@ namespace Tutorial
             Func<bool> started = () => TutorialZone.WasEntered(ZoneFugaStart);
             Func<bool> escaped = () => TutorialZone.WasEntered(ZoneExit);
 
-            Step(12, "Fugir do monstro", "Leia o chat");
+            Step(12, "TitleEscape", "ObjectiveReadChat");
 
             NewTopic();
-            Say("Última lição: FUGIR!");
-            Say("Na partida ele anda solto.");
-            Say("Ele te acha pela visão.");
-            Say("E pelo barulho que você faz.");
-            Say("A porta do fundo vai abrir.");
-            Say("Passou dela, ele acorda.");
-            Say("Aí corra até a SAÍDA!");
+            Say("EscapeLast");
+            Say("EscapeLoose");
+            Say("EscapeSight");
+            Say("EscapeNoise");
+            Say("EscapeDoor");
+            Say("EscapeWakes");
+            Say("EscapeRun");
 
             yield return WaitSpeech();
 
             OpenEscapeDoors();
             TutorialDoorGate.Open(GateFuga);
 
-            SetObjective($"Corra pela porta do fundo do palco até a SAÍDA! ({Key(TutorialKeys.Run)} corre)");
+            SetObjective("EscapeDoorObjective");
 
-            yield return WaitFor(started, 12f, "Pela porta da luz verde, vai!");
+            yield return WaitFor(started, 12f, "EscapeHintGreen");
 
             ReleaseMonster();
             _inFuga = true;
             _hitsTaken = 0;
 
-            SetObjective($"Corra até a SAÍDA! ({Key(TutorialKeys.Run)} corre · feche as portas atrás de você)");
+            SetObjective("EscapeRunObjective");
 
             float nudge = 0f;
 
@@ -975,8 +986,8 @@ namespace Tutorial
 
                     return escaped();
                 }, 20f, 15f,
-                "Siga o corredor.",
-                "Siga as placas de SAÍDA.");
+                "EscapeHintHallway",
+                "EscapeHintSigns");
 
             _inFuga = false;
 
@@ -988,15 +999,15 @@ namespace Tutorial
             _finished = true;
             TutorialFloorHint.Hide(ZoneExit);
 
-            SetObjective("Tutorial concluído!");
+            SetObjective("EndObjective");
 
             string host = NewTopic();
-            Say("VOCÊ SOBREVIVEU!");
-            Say("Tutorial completo.");
-            Say($"{Key(TutorialKeys.Pause)} pausa e abre as opções.");
+            Say("EndSurvived");
+            Say("EndComplete");
+            Say("EndPause");
 
             // Despedida: os outros três também falam.
-            string[] goodbyes = { "boa live!", "boa sorte!", "tchau tchau!" };
+            string[] goodbyes = { "EndByeStream", "EndByeLuck", "EndByeBye" };
             int next = 0;
 
             foreach (string teacher in Teachers)
@@ -1006,15 +1017,18 @@ namespace Tutorial
 
             if (_state != null) _state.SetInputLocked(Interfaces.InputLockReason.EndGame, true);
 
-            if (hud != null)
-            {
-                hud.ShowEndCard(
-                    "Tutorial concluído!",
-                    "Na partida: faça suas missões, grave coisas para a audiência, cumpra as doações, " +
-                    "complete a missão principal e fuja pela saída antes que o monstro te pegue.",
-                    "Voltar ao menu", ReturnToMenu,
-                    "Jogar de novo", Restart);
-            }
+            ShowEndCard();
+        }
+
+        private void ShowEndCard()
+        {
+            if (hud == null) return;
+
+            hud.ShowEndCard(
+                TutorialText.Get("EndObjective"),
+                TutorialText.Get("EndBody"),
+                TutorialText.Get("EndMenu"), ReturnToMenu,
+                TutorialText.Get("EndAgain"), Restart);
         }
 
         /// <summary>
@@ -1026,7 +1040,7 @@ namespace Tutorial
             // O jogador já fez a tarefa e a porta ainda está vermelha: a faixa diz o porquê.
             if (_speech.Count > 0 || Time.time < _nextLineTime)
             {
-                SetObjective("Leia o chat: a porta abre quando as mensagens acabarem");
+                SetObjective("ObjectiveWaitChat");
             }
 
             yield return WaitSpeech();
@@ -1041,7 +1055,7 @@ namespace Tutorial
         {
             if (TutorialZone.WasEntered(zone)) yield break;
 
-            SetObjective("A porta abriu! Vá para a próxima sala");
+            SetObjective("ObjectiveNextRoom");
 
             while (!TutorialZone.WasEntered(zone)) yield return null;
         }
@@ -1142,15 +1156,28 @@ namespace Tutorial
 
             _puzzleStarted = true;
 
-            // O prefab do cano vem com o rótulo padrão do marcador ("Pegar"). Só nas peças desta
-            // cena, já instanciadas: o prefab do jogo fica como está.
-            FieldInfo label = typeof(InteractionMarker).GetField("actionLabel", Private);
-            if (label == null) return;
+            RefreshMarkerLabels();
+        }
 
-            foreach (PipeTotem pipe in FindObjectsByType<PipeTotem>(FindObjectsSortMode.None))
-            {
-                foreach (InteractionMarker marker in pipe.GetComponentsInChildren<InteractionMarker>(true)) label.SetValue(marker, "Girar");
-            }
+        /// <summary>
+        /// Rótulo ao lado da tecla, no idioma do jogador. Os prefabs do cano e do quadro de luz vêm com
+        /// o padrão do marcador ("Pegar"). Só nas peças desta cena, já instanciadas: os prefabs do jogo
+        /// ficam como estão.
+        /// </summary>
+        private void RefreshMarkerLabels()
+        {
+            SetMarkerLabel(circuit, "LabelRestore");
+
+            foreach (PipeTotem pipe in FindObjectsByType<PipeTotem>(FindObjectsSortMode.None)) SetMarkerLabel(pipe, "LabelTurn");
+        }
+
+        private static void SetMarkerLabel(Component target, string key)
+        {
+            if (target == null) return;
+
+            string label = TutorialText.Get(key);
+
+            foreach (InteractionMarker marker in target.GetComponentsInChildren<InteractionMarker>(true)) SetField(marker, "actionLabel", label);
         }
 
         private void UpdatePuzzleObjective()
@@ -1168,7 +1195,7 @@ namespace Tutorial
                 if (pipe.IsCorrect) correct++;
             }
 
-            SetObjective($"Gire os canos da parede ({Key(TutorialKeys.Interact)}) até o caminho ficar inteiro  ({correct}/{Mathf.Max(total, 1)} no lugar)");
+            SetObjective("PuzzlePipesObjective", correct, Mathf.Max(total, 1));
         }
 
         private void RevealMainMissionFallback()
@@ -1212,7 +1239,11 @@ namespace Tutorial
                 return false;
             }
 
-            spawn.Invoke(donationManager, new object[] { tutorialDonation, _state });
+            // O pedido no idioma do jogador, numa cópia: o asset do projeto fica como está.
+            DonationDefinition donation = Instantiate(tutorialDonation);
+            donation.message = TutorialText.Get("DonationMessage");
+
+            spawn.Invoke(donationManager, new object[] { donation, _state });
             return true;
         }
 
@@ -1337,7 +1368,7 @@ namespace Tutorial
             if (_player != null && Vector3.Distance(_player.transform.position, position) > 4f) return;
 
             _nextGateComment = Time.time + 8f;
-            SayNow("Essa porta ainda não abre.", "Abre quando o chat acabar.");
+            SayNow("GateClosed", "GateWaitChat");
         }
 
         /// <summary>
@@ -1361,19 +1392,19 @@ namespace Tutorial
 
             if (!_inFuga)
             {
-                SayNow("Ufa! Aqui você não morre.", "Na partida, cuidado!");
+                SayNow("HitSafe", "HitCareful");
                 yield break;
             }
 
             if (_hitsTaken < 3)
             {
-                SayNow("Ele te pegou! CORRE!", "Na partida, o golpe tira vida.");
+                SayNow("HitRun", "HitHurts");
                 yield break;
             }
 
             _hitsTaken = 0;
 
-            SayNow("Vamos de novo!", "Corra e feche as portas.");
+            SayNow("HitAgain", "HitCloseDoors");
 
             if (monsterRemote != null) monsterRemote.SendHome();
 
@@ -1388,17 +1419,30 @@ namespace Tutorial
 
         // ------------------------------------------------------------------ chat e objetivos
 
+        // Daqui para baixo, título, objetivo e fala são chaves da tabela "Tutorial" (TutorialText).
+
         private void Step(int step, string title, string objective)
         {
             _step = step;
             _stepTitle = title;
 
-            if (hud != null) hud.SetObjective(step, TotalSteps, title, objective);
+            SetObjective(objective);
         }
 
-        private void SetObjective(string objective)
+        private void SetObjective(string objective, params object[] arguments)
         {
-            if (hud != null) hud.SetObjective(_step, TotalSteps, _stepTitle, objective);
+            _objective = objective;
+            _objectiveArguments = arguments;
+
+            if (hud != null) hud.SetObjective(_step, TotalSteps, TutorialText.Get(_stepTitle), TutorialText.Get(objective, arguments));
+        }
+
+        /// <summary>O que já está na tela, de novo no idioma novo. As mensagens já ditas no chat ficam.</summary>
+        private void MenuText_OnLanguageChanged()
+        {
+            if (_objective != null) SetObjective(_objective, _objectiveArguments);
+            if (_ready) RefreshMarkerLabels();
+            if (_finished) ShowEndCard();
         }
 
         /// <summary>
@@ -1419,38 +1463,40 @@ namespace Tutorial
         private string Speaker => _topic ?? Dev;
 
         /// <summary>Fala do assunto atual na fila: sai no ritmo de leitura, ninguém espera por ela.</summary>
-        private void Say(string text) => Enqueue(Speaker, text, null);
+        private void Say(string key) => Enqueue(new Line(Speaker, key, null));
 
         /// <summary>Fala com nome fixo (apresentação e despedida), fora do assunto atual.</summary>
-        private void SayAs(string who, string text) => Enqueue(who, text, null);
+        private void SayAs(string who, string key) => Enqueue(new Line(who, key, null));
 
         /// <summary>
         /// Fala que ensina uma ação: se o jogador já fez (<paramref name="done"/>) quando chegar a vez
         /// dela, ela é descartada.
         /// </summary>
-        private void Teach(Func<bool> done, string text) => Enqueue(Speaker, text, done);
+        private void Teach(Func<bool> done, string key, params object[] arguments) => Enqueue(new Line(Speaker, key, done, arguments));
 
         /// <summary>
         /// Aviso que não pode esperar a fila (golpe do monstro, porta de lição): entra na frente das
         /// falas pendentes, na ordem dada.
         /// </summary>
-        private void SayNow(params string[] lines)
+        private void SayNow(params string[] keys)
         {
-            for (int i = 0; i < lines.Length; i++) _speech.Insert(i, new Line(Speaker, lines[i], null));
+            for (int i = 0; i < keys.Length; i++) _speech.Insert(i, new Line(Speaker, keys[i], null));
 
             // Urgente, mas não colado na mensagem anterior: dá pelo menos 2 s para ler.
             _nextLineTime = Mathf.Min(_nextLineTime, Mathf.Max(Time.time, _lastPostTime + 2f));
         }
 
-        private void Enqueue(string who, string text, Func<bool> skip)
+        private void Enqueue(Line line)
         {
+            string text = line.Text;
+
             // Uma frase por mensagem, sem quebrar: a fala tem que caber no chat na fonte cheia.
-            if (VisibleLength(text) > ChatLineBudget - who.Length - 2)
+            if (VisibleLength(text) > ChatLineBudget - line.Who.Length - 2)
             {
-                Debug.LogWarning($"Tutorial: fala longa para o chat ({VisibleLength(text)} letras com {who}): {text}");
+                Debug.LogWarning($"Tutorial: fala longa para o chat ({VisibleLength(text)} letras com {line.Who}): {text}");
             }
 
-            _speech.Add(new Line(who, text, skip));
+            _speech.Add(line);
         }
 
         private void Speak()
@@ -1465,11 +1511,12 @@ namespace Tutorial
                 // Ensina algo que o jogador já fez: descartada.
                 if (line.Skip != null && line.Skip()) continue;
 
-                Post(line.Who, line.Text);
+                string text = line.Text;
+                Post(line.Who, text);
                 _lastPostTime = Time.time;
 
                 // Quem está começando lê devagar: tempo mínimo por mensagem, mais por letra.
-                _nextLineTime = Time.time + Mathf.Max(minLineSeconds, VisibleLength(line.Text) * secondsPerCharacter);
+                _nextLineTime = Time.time + Mathf.Max(minLineSeconds, VisibleLength(text) * secondsPerCharacter);
                 return;
             }
         }
@@ -1556,8 +1603,6 @@ namespace Tutorial
         private IEnumerator WaitFor(Func<bool> done, float firstHint, params string[] hints) =>
             WaitFor(done, firstHint, Mathf.Max(8f, firstHint), hints);
 
-        // Vermelho de cortina: destaca a tecla no chat e na faixa sem o amarelo de antes.
-        private static string Key(string key) => $"<b><color=#F0705C>[{key}]</color></b>";
 
         // ------------------------------------------------------------------ reflexão
 

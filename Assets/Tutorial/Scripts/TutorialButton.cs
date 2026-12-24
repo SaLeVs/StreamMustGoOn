@@ -9,7 +9,7 @@ namespace Tutorial
     /// (o botão escondido que abre a porta), com o modelo do botão do puzzle de luz. Só existe no
     /// host, como o resto do tutorial.
     /// </summary>
-    public class TutorialButton : MonoBehaviour, IInteractable
+    public class TutorialButton : MonoBehaviour, IInteractable, IInteractionLabel
     {
         [SerializeField] private string buttonId;
         [SerializeField] private Transform cap;
@@ -18,6 +18,7 @@ namespace Tutorial
         public event Action OnPressed;
 
         public string Id => buttonId;
+        public string InteractionLabel => TutorialText.Get("LabelPress");
         public bool IsPressed { get; private set; }
         public bool IsArmed { get; set; } = true;
 
