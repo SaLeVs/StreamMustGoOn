@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Mission Sound
   m_EditorClassIdentifier: ScriptableObjects::ScriptableObjects.MissionSO
   missionID: 4
+  textKey: MissionSound
   missionName: Ajuste o som
   instructions: "O gravador est\xE1 fora de sincronia, fique atento e acerte o momento
     certo"

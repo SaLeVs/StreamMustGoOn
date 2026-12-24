@@ -279,6 +279,7 @@ namespace Prototypes.Editor
                 AssetDatabase.CreateAsset(copy, path);
             }
             copy.missionID = m.missionID;
+            copy.textKey = m.textKey;
             copy.missionName = m.missionName;
             copy.instructions = m.instructions;
             copy.missionImage = m.missionImage;

@@ -15,8 +15,10 @@ namespace Audience
         [SerializeField] private MissionManager missionManager;
         [SerializeField] private AudienceManager audienceManager;
         
-        [SerializeField] private string messageForAudiencePending;
-        [SerializeField] private string messageForAllObjectivesCompletion;
+        [Tooltip("Key of the \"Game\" localization table.")]
+        [SerializeField] private string messageForAudiencePending = "MessageAudiencePending";
+        [Tooltip("Key of the \"Game\" localization table.")]
+        [SerializeField] private string messageForAllObjectivesCompletion = "MessageObjectivesDone";
         [SerializeField] private NavMeshSurface navMeshSurface;
 
         [Tooltip("Totem dos disquetes. Fica travado até as duas metas; vazio procura na cena.")]

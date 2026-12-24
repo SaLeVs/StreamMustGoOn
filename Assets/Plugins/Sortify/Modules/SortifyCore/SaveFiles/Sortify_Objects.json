@@ -447,12 +447,6 @@
             "sceneName": "MicSetup"
         },
         {
-            "colors": [],
-            "styles": [],
-            "showComponents": [],
-            "sceneName": "Netbootstrap"
-        },
-        {
             "colors": [
                 {
                     "objID": "MainMenu_MANAGERS_0",
@@ -521,6 +515,12 @@
             "styles": [],
             "showComponents": [],
             "sceneName": "Game0_Tutorial"
+        },
+        {
+            "colors": [],
+            "styles": [],
+            "showComponents": [],
+            "sceneName": "Netbootstrap"
         }
     ]
 }

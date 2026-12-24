@@ -379,12 +379,6 @@
             "sceneName": "Lose"
         },
         {
-            "colors": [],
-            "styles": [],
-            "showComponents": [],
-            "sceneName": "Game0_Tutorial"
-        },
-        {
             "colors": [
                 {
                     "objID": "Lobby_MANAGERS_0",
@@ -453,12 +447,6 @@
             "sceneName": "MicSetup"
         },
         {
-            "colors": [],
-            "styles": [],
-            "showComponents": [],
-            "sceneName": "Netbootstrap"
-        },
-        {
             "colors": [
                 {
                     "objID": "MainMenu_MANAGERS_0",
@@ -521,6 +509,18 @@
             ],
             "showComponents": [],
             "sceneName": "Game"
+        },
+        {
+            "colors": [],
+            "styles": [],
+            "showComponents": [],
+            "sceneName": "Game0_Tutorial"
+        },
+        {
+            "colors": [],
+            "styles": [],
+            "showComponents": [],
+            "sceneName": "Netbootstrap"
         }
     ]
 }

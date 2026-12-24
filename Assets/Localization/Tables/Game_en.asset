@@ -1,0 +1,452 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Game_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 469a678f0f59eb744b9bf833204b5680, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1178415104
+    m_Localized: UNAVAILABLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192320
+    m_Localized: Pick up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192321
+    m_Localized: Insert floppy disk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192322
+    m_Localized: Place box
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192323
+    m_Localized: Turn on/off
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192324
+    m_Localized: Choose contract
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192325
+    m_Localized: Vote
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192326
+    m_Localized: It's another player's mission
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192327
+    m_Localized: It's not your mission
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192328
+    m_Localized: Only its owner can take it
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192329
+    m_Localized: Only its owner can use it
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192330
+    m_Localized: Only its owner can turn it
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192331
+    m_Localized: Mission complete!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192332
+    m_Localized: There's already a box here
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192333
+    m_Localized: 'Inventory full
+
+      Hold another box to swap'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192334
+    m_Localized: 'Inventory full
+
+      Hold another item to swap'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192335
+    m_Localized: 'The power isn''t out
+
+      The breaker box restores it after a
+      blackout'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192336
+    m_Localized: Another player is at the board
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192337
+    m_Localized: You're already ready
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192338
+    m_Localized: It's another player's totem
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192339
+    m_Localized: Not open yet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192340
+    m_Localized: 'Still to do:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192341
+    m_Localized: '- Complete the main mission'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192342
+    m_Localized: '- Reach the audience goal'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192343
+    m_Localized: 'You don''t have a floppy disk
+
+      Check the LOST AND FOUND
+
+      Floppy
+      disks: {0}/{1}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192344
+    m_Localized: All the floppy disks are already in the totem
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192345
+    m_Localized: MISSIONS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192346
+    m_Localized: Laertes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192347
+    m_Localized: Record the monster on the main stage, look for marks on the floor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192348
+    m_Localized: Misplaced boxes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192349
+    m_Localized: Every box has its place, the symbols will guide you
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192350
+    m_Localized: Let there be light
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192351
+    m_Localized: The lighting is off, adjust it until the room finds its balance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192352
+    m_Localized: Exhaust vent
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192353
+    m_Localized: The pipes are crooked, turn them back into place
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192354
+    m_Localized: Tune the sound
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192355
+    m_Localized: The recorder is out of sync, stay sharp and hit the right moment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192356
+    m_Localized: Escape
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192357
+    m_Localized: Missions complete! Reach the maximum audience and find a way to
+      open the escape doors!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192358
+    m_Localized: All objectives complete! Find the totem and insert your floppy disk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192359
+    m_Localized: All objectives complete! The escape doors are open. Get out now!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192360
+    m_Localized: Check
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192361
+    m_Localized: Leave
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192362
+    m_Localized: Hamlet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192363
+    m_Localized: Heavy is the Crown
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192364
+    m_Localized: 'The theater reopens for the premiere of Hamlet, but the cast is
+      not alone: something took over the role of Laertes and prowls backstage. Fix
+      up the theater, record everything for the audience and catch the monster on
+      the main stage. The more people watching, the closer you are to the exit.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192365
+    m_Localized: CONTRACT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192366
+    m_Localized: DIFFICULTY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192367
+    m_Localized: AUDIENCE GOAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192368
+    m_Localized: viewers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192369
+    m_Localized: PREMIERE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192370
+    m_Localized: Quiet on stage... it listens.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192371
+    m_Localized: OBJECTIVES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192372
+    m_Localized: CAST
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192373
+    m_Localized: No contract
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192374
+    m_Localized: Main mission
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192375
+    m_Localized: Easy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192376
+    m_Localized: Medium
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192377
+    m_Localized: Hard
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192378
+    m_Localized: Reach an audience of <b>{0}</b>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192379
+    m_Localized: Record stage props and the monster to draw viewers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192380
+    m_Localized: Insert the floppy disks in the totem and escape the theater
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192381
+    m_Localized: Use the arrows to choose the contract
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192382
+    m_Localized: This is the only contract for now
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192383
+    m_Localized: The host chooses the contract
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192384
+    m_Localized: I'M READY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192385
+    m_Localized: CANCEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192386
+    m_Localized: '{0} of {1} ready'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192387
+    m_Localized: Curtain rises in <size=160%>{0}</size>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192388
+    m_Localized: Ready
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192389
+    m_Localized: Waiting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192390
+    m_Localized: Connecting...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192391
+    m_Localized: you
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192392
+    m_Localized: ','
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192393
+    m_Localized: 'Watching: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192394
+    m_Localized: escaped
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192395
+    m_Localized: dead
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192396
+    m_Localized: "{0} \xB7 can talk to you"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192397
+    m_Localized: "{0} \xB7 you can't hear them"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192398
+    m_Localized: ERROR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192399
+    m_Localized: WARNING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192400
+    m_Localized: NOTICE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192401
+    m_Localized: 'Congratulations!
+
+      You fulfilled the contract.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192402
+    m_Localized: 'Out of chances!
+
+      Nobody made it out alive.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192403
+    m_Localized: LEAVE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192404
+    m_Localized: INTERMISSION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192405
+    m_Localized: CONTINUE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192406
+    m_Localized: OPTIONS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192407
+    m_Localized: QUIT GAME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192408
+    m_Localized: STREAM PAUSED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192409
+    m_Localized: GAMEPLAY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192410
+    m_Localized: SETTINGS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192411
+    m_Localized: Adjust the brightness until the images are clearly visible on your
+      screen!!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192412
+    m_Localized: BRIGHTNESS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192413
+    m_Localized: CONTROLS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192414
+    m_Localized: BACK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192415
+    m_Localized: MICROPHONE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192416
+    m_Localized: BRIGHTNESS CALIBRATION
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192417
+    m_Localized: Brightness
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192418
+    m_Localized: DEVICES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192419
+    m_Localized: INPUT DEVICE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192420
+    m_Localized: OUTPUT DEVICE
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

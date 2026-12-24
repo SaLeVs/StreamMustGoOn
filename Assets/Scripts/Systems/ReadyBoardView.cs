@@ -72,19 +72,8 @@ namespace Systems
         [SerializeField, Range(0f, 1f)] private float disabledArrowAlpha = 0.3f;
 
         [Header("Texts")]
-        [SerializeField] private string[] difficultyNames = { "Fácil", "Média", "Difícil" };
-        [SerializeField] private string audienceObjectiveFormat = "Atinjam <b>{0}</b> de audiência";
-        [SerializeField] private string audienceObjectiveHint = "Gravem objetos de cena e o monstro para atrair público";
-        [SerializeField] private string escapeObjective = "Coloquem os disquetes no totem e fujam do teatro";
-        [SerializeField] private string hostPickHint = "Use as setas para escolher o contrato";
-        [SerializeField] private string hostOnlyContractHint = "Só há este contrato por enquanto";
-        [SerializeField] private string clientPickHint = "O host escolhe o contrato";
-        [SerializeField] private string readyLabel = "Estou pronto";
-        [SerializeField] private string cancelLabel = "Cancelar";
-        [SerializeField] private string readyCountFormat = "{0} de {1} prontos";
         [Tooltip("{0} = current contract, {1} = how many there are.")]
         [SerializeField] private string contractIndexFormat = "{0} / {1}";
-        [SerializeField] private string countdownFormat = "A cortina abre em <size=160%>{0}</size>";
 
         private readonly List<ReadyBoardRosterRow> _rows = new();
         private readonly List<Image> _dots = new();
@@ -107,14 +96,14 @@ namespace Systems
             contractIndexText.text = count > 0 ? string.Format(contractIndexFormat, index + 1, count) : string.Empty;
             if (pickerHintText != null)
             {
-                pickerHintText.text = !canPick ? clientPickHint : several ? hostPickHint : hostOnlyContractHint;
+                pickerHintText.text = GameText.Get(!canPick ? "BoardClientPick" : several ? "BoardHostPick" : "BoardHostOnlyOne");
             }
             BuildDots(index, count);
 
             if (contract == null)
             {
                 posterImage.enabled = false;
-                titleText.text = "Sem contrato";
+                titleText.text = GameText.Get("BoardNoContract");
                 subtitleText.text = descriptionText.text = audienceGoalText.text = string.Empty;
                 mainMissionText.text = audienceObjectiveText.text = escapeObjectiveText.text = string.Empty;
                 return;
@@ -124,27 +113,27 @@ namespace Systems
             if (posterShadow != null) posterShadow.SetActive(contract.poster != null);
             posterImage.sprite = contract.poster;
 
-            titleText.text = contract.contractName;
-            subtitleText.text = contract.posterTitle;
-            descriptionText.text = contract.description;
+            titleText.text = contract.LocalizedName;
+            subtitleText.text = contract.LocalizedPosterTitle;
+            descriptionText.text = contract.LocalizedDescription;
 
             int difficulty = Mathf.Clamp(contract.difficulty, 1, difficultyPips.Length);
             for (int i = 0; i < difficultyPips.Length; i++)
             {
                 difficultyPips[i].color = i < difficulty ? pipOnColor : pipOffColor;
             }
-            difficultyText.text = difficultyNames[Mathf.Clamp(difficulty - 1, 0, difficultyNames.Length - 1)];
+            difficultyText.text = GameText.Get("BoardDifficulty" + Mathf.Clamp(difficulty, 1, 3));
 
             string goal = FormatAudience(contract.maxAudience);
             audienceGoalText.text = goal;
 
             MissionSO main = contract.mainMission;
             mainMissionText.text = main != null
-                ? $"Missão principal: <b>{main.missionName}</b>\n<size=78%><alpha=#B0>{main.instructions}</size>"
-                : "Missão principal";
-            audienceObjectiveText.text = string.Format(audienceObjectiveFormat, goal) +
-                                         $"\n<size=78%><alpha=#B0>{audienceObjectiveHint}</size>";
-            escapeObjectiveText.text = escapeObjective;
+                ? $"{GameText.Get("BoardMainMission")}: <b>{main.LocalizedName}</b>\n<size=78%><alpha=#B0>{main.LocalizedInstructions}</size>"
+                : GameText.Get("BoardMainMission");
+            audienceObjectiveText.text = GameText.Get("BoardAudienceObjective", goal) +
+                                         $"\n<size=78%><alpha=#B0>{GameText.Get("BoardAudienceHint")}</size>";
+            escapeObjectiveText.text = GameText.Get("BoardEscapeObjective");
         }
 
         public void ShowRoster(IReadOnlyList<RosterEntry> entries, int readyCount, int expected)
@@ -167,12 +156,12 @@ namespace Systems
                 }
             }
 
-            readyCountText.text = string.Format(readyCountFormat, readyCount, Mathf.Max(expected, entries.Count));
+            readyCountText.text = GameText.Get("BoardReadyCount", readyCount, Mathf.Max(expected, entries.Count));
         }
 
         public void ShowLocalReady(bool isReady)
         {
-            readyButtonText.text = isReady ? cancelLabel : readyLabel;
+            readyButtonText.text = GameText.Get(isReady ? "BoardCancel" : "BoardReady");
 
             if (readyButtonSprite != null && cancelButtonSprite != null)
             {
@@ -202,7 +191,7 @@ namespace Systems
             if (second == _lastCountdownSecond) return;
 
             _lastCountdownSecond = second;
-            countdownText.text = string.Format(countdownFormat, Mathf.Max(second, 0));
+            countdownText.text = GameText.Get("BoardCountdown", Mathf.Max(second, 0));
         }
 
         /// <summary>Hidden for clients; dimmed for the host while there's nothing to switch to.</summary>
@@ -236,8 +225,9 @@ namespace Systems
 
         private static string FormatAudience(float value)
         {
-            // "1.200", pt-BR grouping without depending on culture data being in the build.
-            return Mathf.RoundToInt(value).ToString("N0", System.Globalization.CultureInfo.InvariantCulture).Replace(',', '.');
+            // "1.200" or "1,200": grouping by language without depending on culture data being in the build.
+            return Mathf.RoundToInt(value).ToString("N0", System.Globalization.CultureInfo.InvariantCulture)
+                .Replace(",", GameText.Get("NumberGroupSeparator"));
         }
     }
 }

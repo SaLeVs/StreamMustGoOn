@@ -9,11 +9,29 @@ public class MissioninstructionsUI : MonoBehaviour
     [SerializeField] private TextMeshProUGUI instructionsText;
     [SerializeField] private Image missionImage;
 
+    private MissionSO _mission;
+
     public void Setup(MissionSO mission)
     {
-        titleText.text = mission.missionName;
-        instructionsText.text = mission.instructions;
+        _mission = mission;
         missionImage.sprite = mission.missionImage;
+        RefreshTexts();
+    }
+
+    private void OnEnable()
+    {
+        MenuText.LanguageChanged += RefreshTexts;
+        RefreshTexts();
+    }
+
+    private void OnDisable() => MenuText.LanguageChanged -= RefreshTexts;
+
+    private void RefreshTexts()
+    {
+        if (_mission == null) return;
+
+        titleText.text = _mission.LocalizedName;
+        instructionsText.text = _mission.LocalizedInstructions;
     }
     
 }

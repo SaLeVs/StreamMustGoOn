@@ -798,7 +798,7 @@ namespace Tutorial
                 yield return WaitFor(panelShown, 8f, "PuzzlePanelShowHint");
             }
 
-            string title = puzzleSelector != null && puzzleSelector.Mission != null ? puzzleSelector.Mission.missionName : "Exaustor";
+            string title = puzzleSelector != null && puzzleSelector.Mission != null ? puzzleSelector.Mission.LocalizedName : GameText.Get("MissionPipesName");
 
             UpdatePuzzleObjective();
 

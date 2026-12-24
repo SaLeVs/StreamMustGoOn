@@ -1,0 +1,441 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Game_pt
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: pt
+  m_SharedData: {fileID: 11400000, guid: 469a678f0f59eb744b9bf833204b5680, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1178415104
+    m_Localized: "INDISPON\xCDVEL"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192320
+    m_Localized: Pegar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192321
+    m_Localized: Colocar disquete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192322
+    m_Localized: Colocar caixa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192323
+    m_Localized: Ligar/Desligar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192324
+    m_Localized: Escolher contrato
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192325
+    m_Localized: Votar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192326
+    m_Localized: "\xC9 miss\xE3o de outro jogador"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192327
+    m_Localized: "N\xE3o \xE9 miss\xE3o sua"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192328
+    m_Localized: "S\xF3 o dono pode pegar"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192329
+    m_Localized: "S\xF3 o dono pode usar"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192330
+    m_Localized: "S\xF3 o dono pode girar"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192331
+    m_Localized: "Miss\xE3o completa!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192332
+    m_Localized: "J\xE1 tem uma caixa aqui"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192333
+    m_Localized: "Invent\xE1rio cheio\nSegure outra caixa pra trocar"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192334
+    m_Localized: "Invent\xE1rio cheio\nSegure outro item pra trocar"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192335
+    m_Localized: "A luz n\xE3o caiu\nO quadro religa depois do apag\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192336
+    m_Localized: "Outro jogador est\xE1 no quadro"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192337
+    m_Localized: "Voc\xEA j\xE1 est\xE1 pronto"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192338
+    m_Localized: "\xC9 o totem de outro jogador"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192339
+    m_Localized: "Ainda n\xE3o liberado"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192340
+    m_Localized: 'Falta:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192341
+    m_Localized: "- Concluir a miss\xE3o principal"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192342
+    m_Localized: "- Atingir a meta de audi\xEAncia"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192343
+    m_Localized: "Voc\xEA n\xE3o tem disquete\nProcure nos ACHADOS E PERDIDOS\nDisquetes:
+      {0}/{1}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192344
+    m_Localized: "Todos os disquetes j\xE1 est\xE3o no totem"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192345
+    m_Localized: "MISS\xD5ES"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192346
+    m_Localized: Laerte
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192347
+    m_Localized: "Grave o monstro no palco principal, procure marcas no ch\xE3o"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192348
+    m_Localized: Caixas fora do lugar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192349
+    m_Localized: "Cada caixa tem seu lugar, os s\xEDmbolos v\xE3o te guiar"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192350
+    m_Localized: "Fa\xE7a-se a luz"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192351
+    m_Localized: "A ilumina\xE7\xE3o est\xE1 estranha, ajuste at\xE9 a sala encontrar
+      o equil\xEDbrio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192352
+    m_Localized: Exaustor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192353
+    m_Localized: "Os canos est\xE3o desalinhados, gire-os de volta para o lugar"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192354
+    m_Localized: Ajuste o som
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192355
+    m_Localized: "O gravador est\xE1 fora de sincronia, fique atento e acerte o momento
+      certo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192356
+    m_Localized: Fuga
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192357
+    m_Localized: "Miss\xF5es conclu\xEDdas! Atinja a audi\xEAncia m\xE1xima e encontre
+      um jeito de abrir as portas de fuga!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192358
+    m_Localized: "Todos os objetivos conclu\xEDdos! Encontre o totem e deposite seu
+      disquete"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192359
+    m_Localized: "Todos os objetivos conclu\xEDdos! As portas de fuga est\xE3o abertas.
+      Saia agora!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192360
+    m_Localized: Checar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192361
+    m_Localized: Sair
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192362
+    m_Localized: Hamlet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192363
+    m_Localized: Heavy is the Crown
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192364
+    m_Localized: "O teatro reabre para a estreia de Hamlet, mas o elenco n\xE3o est\xE1
+      sozinho: algo assumiu o papel de Laertes e ronda os bastidores. Arrumem o teatro,
+      gravem tudo para a plateia e flagrem o monstro em cena no palco principal.
+      Quanto mais gente assistindo, mais perto voc\xEAs est\xE3o da sa\xEDda."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192365
+    m_Localized: CONTRATO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192366
+    m_Localized: DIFICULDADE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192367
+    m_Localized: "META DE AUDI\xCANCIA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192368
+    m_Localized: espectadores
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192369
+    m_Localized: ESTREIA HOJE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192370
+    m_Localized: "Sil\xEAncio no palco... ele escuta."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192371
+    m_Localized: OBJETIVOS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192372
+    m_Localized: ELENCO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192373
+    m_Localized: Sem contrato
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192374
+    m_Localized: "Miss\xE3o principal"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192375
+    m_Localized: "F\xE1cil"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192376
+    m_Localized: "M\xE9dia"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192377
+    m_Localized: "Dif\xEDcil"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192378
+    m_Localized: "Atinjam <b>{0}</b> de audi\xEAncia"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192379
+    m_Localized: "Gravem objetos de cena e o monstro para atrair p\xFAblico"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192380
+    m_Localized: Coloquem os disquetes no totem e fujam do teatro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192381
+    m_Localized: Use as setas para escolher o contrato
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192382
+    m_Localized: "S\xF3 h\xE1 este contrato por enquanto"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192383
+    m_Localized: O host escolhe o contrato
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192384
+    m_Localized: ESTOU PRONTO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192385
+    m_Localized: CANCELAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192386
+    m_Localized: '{0} de {1} prontos'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192387
+    m_Localized: A cortina abre em <size=160%>{0}</size>
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192388
+    m_Localized: Pronto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192389
+    m_Localized: Aguardando
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192390
+    m_Localized: Conectando...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192391
+    m_Localized: "voc\xEA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192392
+    m_Localized: .
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192393
+    m_Localized: 'Assistindo: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192394
+    m_Localized: escapou
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192395
+    m_Localized: morto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192396
+    m_Localized: "{0} \xB7 fala com voc\xEA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192397
+    m_Localized: "{0} \xB7 voc\xEA n\xE3o ouve"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192398
+    m_Localized: ERRO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192399
+    m_Localized: "ATEN\xC7\xC3O"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192400
+    m_Localized: AVISO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192401
+    m_Localized: "Parab\xE9ns!\nVoc\xEA cumpriu o contrato."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192402
+    m_Localized: "Acabaram as chances!\nNingu\xE9m saiu vivo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192403
+    m_Localized: SAIR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192404
+    m_Localized: INTERVALO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192405
+    m_Localized: CONTINUAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192406
+    m_Localized: "OP\xC7\xD5ES"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192407
+    m_Localized: SAIR DO JOGO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192408
+    m_Localized: "TRANSMISS\xC3O PAUSADA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192409
+    m_Localized: JOGABILIDADE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192410
+    m_Localized: AJUSTES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192411
+    m_Localized: "Ajuste o brilho at\xE9 as imagens ficarem bem vis\xEDveis na sua
+      tela!!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192412
+    m_Localized: BRILHO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192413
+    m_Localized: CONTROLES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192414
+    m_Localized: VOLTAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192415
+    m_Localized: MICROFONE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192416
+    m_Localized: "CALIBRA\xC7\xC3O DE BRILHO"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192417
+    m_Localized: Brilho
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192418
+    m_Localized: DISPOSITIVOS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192419
+    m_Localized: DISPOSITIVO DE ENTRADA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192420
+    m_Localized: "DISPOSITIVO DE SA\xCDDA"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

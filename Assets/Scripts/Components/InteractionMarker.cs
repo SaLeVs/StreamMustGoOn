@@ -22,9 +22,10 @@ namespace Components
         /// <summary>Every enabled marker in the loaded scenes.</summary>
         public static IReadOnlyList<InteractionMarker> Active => ActiveMarkers;
 
-        [Tooltip("Verb shown next to the key when the player aims at this, e.g. \"Pick up\" or " +
-                 "\"Open\". Leave empty to show the key alone.")]
-        [SerializeField] private string actionLabel = "Pegar";
+        [Tooltip("Verb shown next to the key when the player aims at this: a key of the \"Game\" " +
+                 "localization table, e.g. LabelPickUp. Anything else is shown as written. Leave " +
+                 "empty to show the key alone.")]
+        [SerializeField] private string actionLabel = "LabelPickUp";
 
         [Tooltip("Renderers the brackets wrap around. Leave empty to frame every mesh under " +
                  "this object.")]
@@ -43,7 +44,7 @@ namespace Components
             Interactable is IInteractionLabel labelled && (Interactable as MonoBehaviour) != null
             && !string.IsNullOrEmpty(labelled.InteractionLabel)
                 ? labelled.InteractionLabel
-                : actionLabel;
+                : GameText.GetOr(actionLabel, actionLabel);
         public float RevealDistance => revealDistance;
 
         public IInteractable Interactable { get; private set; }

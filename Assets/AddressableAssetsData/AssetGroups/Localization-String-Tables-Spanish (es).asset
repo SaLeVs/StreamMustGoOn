@@ -15,6 +15,12 @@ MonoBehaviour:
   m_GroupName: Localization-String-Tables-Spanish (es)
   m_GUID: 42b55bf06fdc5f04caeca5c879825974
   m_SerializeEntries:
+  - m_GUID: 63f3150da38dd76429665bb73830deca
+    m_Address: Game_es
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-es
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: bc332ec71a2a96a4781846229c3fec1f
     m_Address: MenuAndOptions_es
     m_ReadOnly: 1

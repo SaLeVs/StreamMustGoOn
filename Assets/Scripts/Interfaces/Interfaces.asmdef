@@ -1,7 +1,9 @@
 {
     "name": "Interfaces",
     "rootNamespace": "",
-    "references": [],
+    "references": [
+        "GUID:28970d288b8b662418d7fdb717010578"
+    ],
     "includePlatforms": [],
     "excludePlatforms": [],
     "allowUnsafeCode": false,

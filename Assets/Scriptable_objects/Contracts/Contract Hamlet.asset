@@ -27,6 +27,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: d2db786bc5befb64bb9b2062d0a8d6e6, type: 2}
   - {fileID: 11400000, guid: 230624204ce62644f83d9fa6fe4c2832, type: 2}
   maxAudience: 1200
+  textKey: ContractHamlet
   posterTitle: Heavy is the Crown
   description: "O teatro reabre para a estreia de Hamlet, mas o elenco n\xE3o est\xE1
     sozinho: algo assumiu o papel de Laertes e ronda os bastidores. Arrumem o teatro,

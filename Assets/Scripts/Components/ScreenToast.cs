@@ -446,9 +446,9 @@ namespace Components
 
         private static string TitleFor(ToastKind kind) => kind switch
         {
-            ToastKind.Error => "ERRO",
-            ToastKind.Warning => "ATENÇÃO",
-            _ => "AVISO"
+            ToastKind.Error => GameText.Get("ToastError"),
+            ToastKind.Warning => GameText.Get("ToastWarning"),
+            _ => GameText.Get("ToastInfo")
         };
 
         /// <summary>

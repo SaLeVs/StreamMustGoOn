@@ -11,7 +11,8 @@ namespace Objects
         [SerializeField] private Animator leftDoorAnimator;
         [SerializeField] private Animator rightDoorAnimator;
         [SerializeField] private MissionManager missionManager; 
-        [SerializeField] private string messageForDoorsOpen;
+        [Tooltip("Key of the \"Game\" localization table.")]
+        [SerializeField] private string messageForDoorsOpen = "MessageDoorsOpen";
 
         private static readonly int OpenHash = Animator.StringToHash("Open");
 

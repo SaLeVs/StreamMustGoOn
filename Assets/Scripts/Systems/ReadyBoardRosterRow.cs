@@ -27,10 +27,6 @@ namespace Systems
         [SerializeField] private Color waitingColor = new Color(0.86f, 0.62f, 0.3f);
 
         [Header("Texts")]
-        [SerializeField] private string readyLabel = "Pronto";
-        [SerializeField] private string waitingLabel = "Aguardando";
-        [SerializeField] private string connectingLabel = "Conectando...";
-        [SerializeField] private string localSuffix = " <size=75%><alpha=#99>(você)</size>";
         [Tooltip("Appended to the host's name when there is no separate host tag object.")]
         [SerializeField] private string hostSuffix = "  <size=62%><color=#D2353B>HOST</color></size>";
 
@@ -40,8 +36,8 @@ namespace Systems
             string hostMark = isHost && hostTag == null ? hostSuffix : string.Empty;
 
             nameText.text = connecting
-                ? connectingLabel
-                : playerName + (isLocal ? localSuffix : string.Empty) + hostMark;
+                ? GameText.Get("BoardRowConnecting")
+                : playerName + (isLocal ? $" <size=75%><alpha=#99>({GameText.Get("BoardRowYou")})</size>" : string.Empty) + hostMark;
             nameText.color = connecting ? mutedColor : isLocal ? localNameColor : nameColor;
             nameText.fontStyle = connecting ? FontStyles.Italic : FontStyles.Normal;
 
@@ -56,8 +52,8 @@ namespace Systems
 
             statusText.text = state switch
             {
-                State.Ready => readyLabel,
-                State.Waiting => waitingLabel,
+                State.Ready => GameText.Get("BoardRowReady"),
+                State.Waiting => GameText.Get("BoardRowWaiting"),
                 _ => "-",
             };
             statusText.color = stateColor;

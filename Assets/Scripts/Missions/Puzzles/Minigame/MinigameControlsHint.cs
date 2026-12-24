@@ -24,8 +24,6 @@ namespace Missions.Puzzles
         [SerializeField] private KeyHint confirm;
         [SerializeField] private KeyHint cancel;
 
-        [SerializeField] private string confirmText = "Checar";
-        [SerializeField] private string cancelText = "Sair";
 
         [Header("Ícones do mouse")]
         [SerializeField] private Sprite mouseLeftSprite;
@@ -38,10 +36,10 @@ namespace Missions.Puzzles
             if (inputReader == null) return;
 
             string key = inputReader.GetInteractBindingDisplay(out string device, out string control);
-            Show(confirm, key, device, control, confirmText);
+            Show(confirm, key, device, control, GameText.Get("MinigameConfirm"));
 
             key = inputReader.GetPauseBindingDisplay(out device, out control);
-            Show(cancel, key, device, control, cancelText);
+            Show(cancel, key, device, control, GameText.Get("MinigameCancel"));
         }
 
         // Na plaquinha vai o texto da tecla ou o desenho do botão do mouse, nunca os dois.

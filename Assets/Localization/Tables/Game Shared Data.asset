@@ -1,0 +1,436 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Game Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: Game
+  m_TableCollectionNameGuidString: 469a678f0f59eb744b9bf833204b5680
+  m_Entries:
+  - m_Id: 1178415104
+    m_Key: BlockedLabel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192320
+    m_Key: LabelPickUp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192321
+    m_Key: LabelPlaceDisk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192322
+    m_Key: LabelPlaceBox
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192323
+    m_Key: LabelToggleLamp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192324
+    m_Key: LabelChooseContract
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192325
+    m_Key: LabelVote
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192326
+    m_Key: BlockOtherPlayersMission
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192327
+    m_Key: BlockNotYourMission
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192328
+    m_Key: BlockOnlyOwnerTakes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192329
+    m_Key: BlockOnlyOwnerUses
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192330
+    m_Key: BlockOnlyOwnerTurns
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192331
+    m_Key: BlockMissionComplete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192332
+    m_Key: BlockSlotTaken
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192333
+    m_Key: BlockFullInventoryOnTotem
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192334
+    m_Key: BlockFullInventory
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192335
+    m_Key: BlockLightsAreOn
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192336
+    m_Key: BlockBoardInUse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192337
+    m_Key: BlockAlreadyReady
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192338
+    m_Key: BlockNotYourTotem
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192339
+    m_Key: BlockNotOpenYet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192340
+    m_Key: TotemMissing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192341
+    m_Key: TotemMissingMission
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192342
+    m_Key: TotemMissingAudience
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192343
+    m_Key: TotemNoDisk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192344
+    m_Key: TotemComplete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192345
+    m_Key: MissionsTitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192346
+    m_Key: MissionLaerteName
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192347
+    m_Key: MissionLaerteHint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192348
+    m_Key: MissionBoxName
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192349
+    m_Key: MissionBoxHint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192350
+    m_Key: MissionLampsName
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192351
+    m_Key: MissionLampsHint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192352
+    m_Key: MissionPipesName
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192353
+    m_Key: MissionPipesHint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192354
+    m_Key: MissionSoundName
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192355
+    m_Key: MissionSoundHint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192356
+    m_Key: MessageEscapeTitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192357
+    m_Key: MessageAudiencePending
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192358
+    m_Key: MessageObjectivesDone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192359
+    m_Key: MessageDoorsOpen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192360
+    m_Key: MinigameConfirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192361
+    m_Key: MinigameCancel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192362
+    m_Key: ContractHamletName
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192363
+    m_Key: ContractHamletPoster
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192364
+    m_Key: ContractHamletDescription
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192365
+    m_Key: BoardContract
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192366
+    m_Key: BoardDifficulty
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192367
+    m_Key: BoardAudienceGoal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192368
+    m_Key: BoardViewers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192369
+    m_Key: BoardStamp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192370
+    m_Key: BoardPostIt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192371
+    m_Key: BoardObjectives
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192372
+    m_Key: BoardCast
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192373
+    m_Key: BoardNoContract
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192374
+    m_Key: BoardMainMission
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192375
+    m_Key: BoardDifficulty1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192376
+    m_Key: BoardDifficulty2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192377
+    m_Key: BoardDifficulty3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192378
+    m_Key: BoardAudienceObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192379
+    m_Key: BoardAudienceHint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192380
+    m_Key: BoardEscapeObjective
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192381
+    m_Key: BoardHostPick
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192382
+    m_Key: BoardHostOnlyOne
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192383
+    m_Key: BoardClientPick
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192384
+    m_Key: BoardReady
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192385
+    m_Key: BoardCancel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192386
+    m_Key: BoardReadyCount
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192387
+    m_Key: BoardCountdown
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192388
+    m_Key: BoardRowReady
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192389
+    m_Key: BoardRowWaiting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192390
+    m_Key: BoardRowConnecting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192391
+    m_Key: BoardRowYou
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192392
+    m_Key: NumberGroupSeparator
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192393
+    m_Key: SpectatorWatching
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192394
+    m_Key: PlayerEscaped
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192395
+    m_Key: PlayerDead
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192396
+    m_Key: PlayerHearsYou
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192397
+    m_Key: PlayerNotHeard
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192398
+    m_Key: ToastError
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192399
+    m_Key: ToastWarning
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192400
+    m_Key: ToastInfo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192401
+    m_Key: WinText
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192402
+    m_Key: LoseText
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192403
+    m_Key: EndQuit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192404
+    m_Key: PauseTitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192405
+    m_Key: PauseResume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192406
+    m_Key: PauseOptions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192407
+    m_Key: PauseQuitGame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192408
+    m_Key: PauseStreamPaused
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192409
+    m_Key: PauseGameplay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192410
+    m_Key: PauseAdjustments
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192411
+    m_Key: PauseBrightnessHint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192412
+    m_Key: PauseBrightness
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192413
+    m_Key: PauseControls
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192414
+    m_Key: PauseBack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192415
+    m_Key: PauseMicrophone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192416
+    m_Key: PauseBrightnessTitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192417
+    m_Key: PauseBrightnessLabel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192418
+    m_Key: PauseDevices
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192419
+    m_Key: PauseInputDevice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1195192420
+    m_Key: PauseOutputDevice
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 5326063458524856413
+  references:
+    version: 2
+    RefIds:
+    - rid: 5326063458524856413
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1798081048727

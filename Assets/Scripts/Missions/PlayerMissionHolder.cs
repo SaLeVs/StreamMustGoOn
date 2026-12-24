@@ -174,6 +174,7 @@ namespace Missions
             UiSound.Play(missionCompletedSound);
         }
         
+        /// <param name="message">A key of the "Game" localization table, so each player reads it in their language.</param>
         [Rpc(SendTo.Owner)]
         public void SendMessageRpc(string message)
         {

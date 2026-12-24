@@ -75,10 +75,8 @@ MonoBehaviour:
   escapeDoorAnimator: {fileID: 2642020116097758368}
   missionManager: {fileID: 0}
   audienceManager: {fileID: 0}
-  messageForAudiencePending: "Miss\xF5es conclu\xEDdas! Atinja a audi\xEAncia m\xE1xima
-    e encontre um jeito de abrir as portas de fuga!"
-  messageForAllObjectivesCompletion: "Todos os objetivos conclu\xEDdos! Encontre
-    o totem e deposite seu disquete"
+  messageForAudiencePending: MessageAudiencePending
+  messageForAllObjectivesCompletion: MessageObjectivesDone
   navMeshSurface: {fileID: 0}
 --- !u!1001 &1207396254371521348
 PrefabInstance:

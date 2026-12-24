@@ -17,18 +17,37 @@ namespace Missions
         [SerializeField] private TextMeshProUGUI titleText;
         [SerializeField] private Image iconImage;
 
-        [Tooltip("Título mostrado acima do texto do aviso.")]
+        [Tooltip("Chave (tabela \"Game\") do título mostrado acima do texto do aviso. Texto que não é chave aparece como está.")]
         [SerializeField] private string title;
 
         [Tooltip("Ícone mostrado ao lado do título.")]
         [SerializeField] private Sprite icon;
 
+        private string _message;
+
+        // A mensagem chega pela rede como chave: cada jogador lê no próprio idioma.
         public void Setup(string message)
         {
-            messageText.text = message;
+            _message = message;
+            RefreshTexts();
 
-            if (titleText != null) titleText.text = title;
             if (iconImage != null && icon != null) iconImage.sprite = icon;
+        }
+
+        private void OnEnable()
+        {
+            MenuText.LanguageChanged += RefreshTexts;
+            RefreshTexts();
+        }
+
+        private void OnDisable() => MenuText.LanguageChanged -= RefreshTexts;
+
+        private void RefreshTexts()
+        {
+            if (_message == null) return;
+
+            messageText.text = GameText.GetOr(_message, _message);
+            if (titleText != null) titleText.text = GameText.GetOr(title, title);
         }
 
     }

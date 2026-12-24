@@ -2,6 +2,7 @@
     "name": "Missions",
     "rootNamespace": "",
     "references": [
+        "GUID:28970d288b8b662418d7fdb717010578",
         "GUID:6b5a537bece8fae4badd163a9825ee21",
         "GUID:c7d22b9818f77c74bb9088a72fdf1516",
         "GUID:3390de964980adc4b836727a358a363e",

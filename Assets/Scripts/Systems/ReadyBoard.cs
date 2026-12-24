@@ -14,14 +14,8 @@ namespace Systems
     /// </summary>
     public class ReadyBoard : NetworkBehaviour, IInteractable, IInteractionLabel, IInteractionBlockReason
     {
-        [Header("Prompt")]
-        [Tooltip("Shown to the host, who picks the contract.")]
-        [SerializeField] private string hostPromptLabel = "Escolher contrato";
-
-        [Tooltip("Shown to everyone else, who mark themselves ready for it.")]
-        [SerializeField] private string clientPromptLabel = "Votar";
-
-        public string InteractionLabel => IsSpawned && !IsHost ? clientPromptLabel : hostPromptLabel;
+        /// <summary>The host picks the contract; everyone else marks themselves ready for it.</summary>
+        public string InteractionLabel => GameText.Get(IsSpawned && !IsHost ? "LabelVote" : "LabelChooseContract");
 
         [Header("Ready System")]
         [SerializeField] private PlayersReady playersReady;
@@ -50,6 +44,7 @@ namespace Systems
         {
             playersReady.OnStateChanged += PlayersReady_OnStateChanged;
             _contractIndex.OnValueChanged += ContractIndex_OnValueChanged;
+            MenuText.LanguageChanged += MenuText_OnLanguageChanged;
 
             if (IsServer)
             {
@@ -70,6 +65,13 @@ namespace Systems
             }
 
             _contractIndex.OnValueChanged -= ContractIndex_OnValueChanged;
+            MenuText.LanguageChanged -= MenuText_OnLanguageChanged;
+        }
+
+        private void MenuText_OnLanguageChanged()
+        {
+            ApplyContract();
+            RefreshRoster();
         }
 
         private void Update()

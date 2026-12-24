@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Mission Laerte
   m_EditorClassIdentifier: ScriptableObjects::ScriptableObjects.MissionSO
   missionID: 1
+  textKey: MissionLaerte
   missionName: Laerte
   instructions: "Grave o monstro no palco principal, procure marcas no ch\xE3o"
   missionImage: {fileID: 21300000, guid: 144b233a8801e2048ba4821b1f4eb161, type: 3}

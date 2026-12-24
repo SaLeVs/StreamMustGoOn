@@ -7,6 +7,17 @@ O visual de todos vem de um único prefab: `Assets/Prefabs/Ui/MissionInstruction
 |---|---|
 | ![antes](painel-missoes-antes.png) | ![depois](painel-missoes-depois.png) |
 
+## Idiomas
+
+Os textos ficam na tabela **Game** (`Window > Asset Management > Localization Tables`), em pt, en e es.
+Os campos no Inspector guardam a **chave**, não a frase:
+
+- **Missão:** `Text Key` no asset (ex.: `MissionBox`) lê `MissionBoxName` (título) e `MissionBoxHint` (texto).
+  Vazio, ou chave sem entrada, mostra `Mission Name` e `Instructions` do próprio asset.
+- **Contrato** (quadro do Lobby): `Text Key` (ex.: `ContractHamlet`) lê `...Name`, `...Poster` e `...Description`.
+- **Avisos de fuga e rótulo de interação** (`Action Label` do `InteractionMarker`): a chave vai direto no campo.
+  Um texto que não é chave aparece como foi escrito.
+
 ## Os dois tipos de item
 
 | Tipo | Prefab usado | De onde vem o texto | De onde vem título e ícone |
@@ -30,6 +41,7 @@ Cada missão é um asset `MissionSO`:
 | Ajuste o som | `.../Secundary_missions/Mission Sound.asset` | `UI_SoundIconMission.png` |
 
 No Inspector do asset:
+- **Text Key**: início das chaves na tabela Game. É ela que vale; os dois textos abaixo são a reserva.
 - **Mission Name**: título (a linha em negrito ao lado do ícone).
 - **Instructions**: texto embaixo da linha.
 - **Mission Image**: ícone (sprite; os ícones ficam em `Assets/Sprites/MissionsIcons/`).
@@ -40,10 +52,10 @@ Só aparece um aviso por vez (o novo substitui o anterior), sempre no fim da lis
 
 **Título e ícone** (iguais para os três avisos): abrir `Assets/Prefabs/Ui/MissionMessage.prefab`,
 componente `MissionMessageUi`:
-- **Title**: hoje `Fuga`.
+- **Title**: hoje a chave `MessageEscapeTitle` ("Fuga").
 - **Icon**: hoje `Assets/Sprites/MissionsIcons/UI_RunAwayMission.png` (a fita).
 
-**Texto** de cada momento:
+**Texto** de cada momento (o campo guarda a chave; a frase se muda na tabela Game):
 
 | Quando aparece | Prefab | Campo |
 |---|---|---|
@@ -63,8 +75,9 @@ Não mexa no visual direto no `MissionMessage.prefab`, senão ele deixa de ficar
 ## Adicionar uma missão nova
 
 1. Duplicar um asset de `Assets/Scriptable_objects/Contracts/Secundary_missions/` (Ctrl+D).
-2. Trocar **Mission ID** (número que nenhuma outra missão usa), **Mission Name**, **Instructions**
-   e **Mission Image**.
+2. Trocar **Mission ID** (número que nenhuma outra missão usa), **Text Key** (senão ela mostra os textos
+   da missão copiada), **Mission Name**, **Instructions** e **Mission Image**. Criar as entradas
+   `<Text Key>Name` e `<Text Key>Hint` na tabela Game, nos três idiomas.
 3. Ligar o asset ao contrato/puzzle como as outras missões (o painel aparece sozinho quando a missão
    chega ao jogador e some quando ela termina).
 

@@ -176,14 +176,14 @@ namespace UI
             if (state == null) return null;
 
             bool out_ = IsOutOfPlay(state);
-            string what = state.HasWon ? "escapou" : "morto";
+            string what = GameText.Get(state.HasWon ? "PlayerEscaped" : "PlayerDead");
 
             if (isSelf) return out_ ? $"<color=#9a9a9a>({what})</color>" : null;
             if (!out_) return null;
 
             return localOut
-                ? $"<color=#8fd18f>({what} · fala com você)</color>"
-                : $"<color=#9a9a9a>({what} · você não ouve)</color>";
+                ? $"<color=#8fd18f>({GameText.Get("PlayerHearsYou", what)})</color>"
+                : $"<color=#9a9a9a>({GameText.Get("PlayerNotHeard", what)})</color>";
         }
 
         /// <summary>

@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Proto_Mission Lamps
   m_EditorClassIdentifier: ScriptableObjects::ScriptableObjects.MissionSO
   missionID: 2
+  textKey: MissionLamps
   missionName: "Fa\xE7a-se a luz"
   instructions: "A ilumina\xE7\xE3o est\xE1 estranha, ajuste at\xE9 a sala encontrar
     o equil\xEDbrio"

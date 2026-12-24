@@ -73,6 +73,17 @@ No fim, um cartão com **Voltar ao menu** e **Jogar de novo**.
 - **No tutorial ninguém morre:** depois de cada golpe o jogador é curado, e no terceiro golpe da fuga
   ela recomeça do início do corredor.
 
+## Idiomas
+
+Os textos ficam na tabela **Tutorial** (`Window > Asset Management > Localization Tables`), em pt, en e es.
+
+- **Código** (chat, faixa, cartão do fim, rótulos das teclas, pedido da doação): `TutorialText.Get("Chave")`.
+  Nas entradas, `{run}`, `{interact}`, `{chat}`... viram a tecla de verdade; `{0}`, `{1}` são valores do código.
+- **Cena** (placas e marcas de chão): `LocalizeStringEvent` em cada texto. Texto novo na cena: criar a entrada
+  com o português igual ao da cena e rodar `Tools/TCC/Tutorial/Ligar textos da cena à tabela de localização`.
+  Tradução mais comprida que o português encolhe para caber na tábua.
+- **Fala do chat:** até 30 letras em cada idioma (passou, avisa no Console).
+
 ## Portas entre as salas
 
 Cada sala termina numa porta de verdade do jogo (`Door_Black`), trancada com `Door.CloseAndLock`, e a

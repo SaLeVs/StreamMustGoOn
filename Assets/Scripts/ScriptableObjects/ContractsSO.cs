@@ -19,6 +19,11 @@ namespace ScriptableObjects
         public float maxAudience;
 
         [Header("Ready board")]
+        [Tooltip("Start of this contract's keys in the \"Game\" localization table: ContractHamlet reads " +
+                 "ContractHamletName, ContractHamletPoster and ContractHamletDescription. Empty shows " +
+                 "the texts on this asset as they are.")]
+        public string textKey;
+
         [Tooltip("Line under the contract name on the lobby board (the play's poster title).")]
         public string posterTitle;
 
@@ -30,6 +35,18 @@ namespace ScriptableObjects
 
         [Tooltip("1 = easy, 2 = medium, 3 = hard. Shown as pips on the lobby board.")]
         [Range(1, 3)] public int difficulty = 1;
+
+        /// <summary><see cref="contractName"/> in the player's language.</summary>
+        public string LocalizedName => Localized("Name", contractName);
+
+        /// <summary><see cref="posterTitle"/> in the player's language.</summary>
+        public string LocalizedPosterTitle => Localized("Poster", posterTitle);
+
+        /// <summary><see cref="description"/> in the player's language.</summary>
+        public string LocalizedDescription => Localized("Description", description);
+
+        private string Localized(string suffix, string authored) =>
+            string.IsNullOrEmpty(textKey) ? authored : GameText.GetOr(textKey + suffix, authored);
 
         public List<RoomDataSO> GetAllRequiredRooms()
         {

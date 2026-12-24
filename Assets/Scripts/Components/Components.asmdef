@@ -2,6 +2,7 @@
     "name": "Components",
     "rootNamespace": "",
     "references": [
+        "GUID:28970d288b8b662418d7fdb717010578",
         "GUID:1491147abca9d7d4bb7105af628b223e",
         "GUID:9f4f5bf029cebb64f983b7bdc29f62a1",
         "GUID:6b5a537bece8fae4badd163a9825ee21",

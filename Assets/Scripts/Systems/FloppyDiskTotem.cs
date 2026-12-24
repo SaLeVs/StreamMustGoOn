@@ -19,12 +19,6 @@ namespace Systems
                  "MainDoorEscapeManager reports both. Turn off for scenes without that manager.")]
         [SerializeField] private bool lockedUntilObjectives = true;
 
-        [Header("Blocked messages")]
-        [SerializeField] private string missingHeader = "Falta:";
-        [SerializeField] private string missingMainMission = "- Concluir a missão principal";
-        [SerializeField] private string missingAudience = "- Atingir a meta de audiência";
-        [SerializeField] private string noDiskMessage = "Você não tem disquete";
-        [SerializeField] private string completeMessage = "Todos os disquetes já estão no totem";
 
         private readonly NetworkVariable<bool> _mainMissionDone = new NetworkVariable<bool>(
             false,
@@ -54,11 +48,17 @@ namespace Systems
         
         public override void OnNetworkSpawn()
         {
+            MenuText.LanguageChanged += ForgetCachedReason;
+
             if (IsServer)
             {
                 _requiredDisks.Value = PlayerTracker.Instance.ConnectedPlayerCount;
             }
         }
+
+        public override void OnNetworkDespawn() => MenuText.LanguageChanged -= ForgetCachedReason;
+
+        private void ForgetCachedReason() => _cachedReasonKey = -1;
 
         public bool IsUnlocked => !lockedUntilObjectives || (_mainMissionDone.Value && _audienceReached.Value);
 
@@ -98,16 +98,16 @@ namespace Systems
         {
             if (!IsUnlocked)
             {
-                string reason = missingHeader;
-                if (!_mainMissionDone.Value) reason += "\n" + missingMainMission;
-                if (!_audienceReached.Value) reason += "\n" + missingAudience;
+                string reason = GameText.Get("TotemMissing");
+                if (!_mainMissionDone.Value) reason += "\n" + GameText.Get("TotemMissingMission");
+                if (!_audienceReached.Value) reason += "\n" + GameText.Get("TotemMissingAudience");
                 return reason;
             }
 
-            if (IsComplete) return completeMessage;
+            if (IsComplete) return GameText.Get("TotemComplete");
 
             // The tutorial's lost-and-found lesson: a dead player's disk is left there for anyone.
-            return $"{noDiskMessage}\nProcure nos ACHADOS E PERDIDOS\nDisquetes: {_disksPlaced.Value}/{_requiredDisks.Value}";
+            return GameText.Get("TotemNoDisk", _disksPlaced.Value, _requiredDisks.Value);
         }
 
         private static bool HasDisk(GameObject interactor) =>

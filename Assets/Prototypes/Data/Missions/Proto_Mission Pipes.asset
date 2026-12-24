@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Proto_Mission Pipes
   m_EditorClassIdentifier: ScriptableObjects::ScriptableObjects.MissionSO
   missionID: 3
+  textKey: MissionPipes
   missionName: Exaustor
   instructions: "Os canos est\xE3o desalinhados, gire-os de volta para o lugar"
   missionImage: {fileID: 21300000, guid: 74ac37cb8c41b45d294f87b25d76dbf9, type: 3}
